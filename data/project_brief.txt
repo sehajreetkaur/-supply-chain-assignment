@@ -1,0 +1,92 @@
+Supply Chain Analytics: Group Project 2
+
+You are working for Hafen & Home, a German homeware company. The buyers are about
+to meet their suppliers to agree on order volumes for the coming year. The head of sales
+wants to repeat a kitchenware promotion that did particularly well. The regional buyer
+remembers the week differently. “We always sell more before the holidays. How much
+would we have sold at the regular price?” Management would like your team to
+investigate whether price cuts pay off and prepare a weekly sales forecast for the next 13
+weeks.
+
+You will work in your registered groups and use AI-assisted coding to build a demand
+planning suite. A planner should be able to open your tool, import his data, explore the
+sales history and decide which forecast to take to the buying meeting. The provided data
+includes sales and prices for five products in two regions each.
+
+Tasks
+
+   1. Build a working suite that a planner can use to answer his questions. We will
+      assess the demand suite functionality, the clarity of the interface and how easily
+      a user can move from a question to an answer. Keep the functionality limited to
+      what you really need. (25%)
+   2. Explain to management what the sales and price history tells you. Analyze prior
+      demand history and check how it aligns to expectation. Also check where demand
+      differs from expectations and whether the extra units sold during a price cut justify
+      the discount. (60%)
+   3. Produce accurate out-of-sample forecasts and document your approach. We will
+      evaluate all groups on the same held-out sample using MAPE. Lower values
+      indicate better accuracy. (15%)
+
+
+
+Deliverables
+
+   1. Demand planning suite: You are free to use any tool that you would like to use.
+      However, you need to able provide your demand planning suite with the
+      submission (as zipped html upload or via a website deployed).
+
+   2. 10-page report in Power Point: The report should explain the functionalities of the
+      department tool and describe the insights you created on the data.
+
+   3. Demand forecast for next 13 weeks. Provide a csv file providing your demand
+      forecast and provide any relevant assumptions and insights you made in the
+      report.
+
+
+
+
+                                            1
+Some ideas for building your demand planning suite
+
+   1. Check the data quality. Match the two data sets with price and sales by week,
+      region and product group. How many series and weeks are available? Where are
+      prices missing, where are sales zero and which observations look unusual?
+      Explain how you handled the issues that affect your conclusions.
+
+   2. Describe historical sales. Which product groups account for the highest share of
+      sales? Compare a steady seller with a spiky one. Look for seasonal peaks, regional
+      differences and groups that appear to start or stop selling. Use the weekly history
+      to distinguish a possible launch or withdrawal from a temporary gap.
+
+   3. Investigate the effect of price cuts. Choose a reference price and estimate how
+      many units you would have sold at that price during a discount week. Compare
+      the estimated extra sales with the uplift needed to preserve revenue. Does the
+      pattern repeat in the other region? Consider seasonality and changes in product
+      mix. Explain any assumptions about missing prices or margins.
+
+   4. Build an interactive dashboard. Let the planner select a region and product group,
+      inspect sales and prices, compare historical forecasts with actual sales and view
+      the next 52 weeks.
+
+   5. Develop forecasts using naïve forecasting, simple exponential smoothing, trend
+      forecasting, seasonal forecasting and forecasting with prices for each of the ten
+      series. Test all methods on the same historical data and calculate the most
+      important metric for forecasting accuracy to compare the different approaches.
+      so the planner can see whether a method tends to forecast too high or too low.
+
+   6. Forecast the next 13 weeks. Explain the future prices you assume and why you
+      chose the final method for each series.
+
+Notes:
+
+   (i)     Keep the user interface in line with your real needs. You easily add more and
+           more functionalities that you do not really require.
+   (ii)    Keep the user interface generic and do not hardcode specific message in to
+           individual SKUs
+   (iii)   For the integration of prices a ARIMAX model could be helpful.
+
+
+
+
+                                           2
+
