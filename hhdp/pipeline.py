@@ -31,6 +31,16 @@ def analyse(ds: Dataset, price_mode: str = "reference", margin: float = 0.5) -> 
     return Results(bt, met, sel, wk, ev, el)
 
 
+def future_calendar(ds: Dataset, n: int = HORIZON) -> pd.DatetimeIndex:
+    """The next `n` weeks after the last observed week (file rows first, then extended)."""
+    fut = pd.DatetimeIndex(ds.future_weeks)
+    if len(fut) >= n:
+        return fut[:n]
+    start = fut[-1] if len(fut) else ds.hist["Week"].max()
+    extra = pd.date_range(start + pd.Timedelta(weeks=1), periods=n - len(fut), freq="7D")
+    return fut.append(extra)
+
+
 def final_forecast(ds: Dataset, choice: dict[str, str], weeks=None, price_mode: str = "reference",
                    price_override: dict[str, np.ndarray] | None = None,
                    bias: dict[str, float] | None = None) -> pd.DataFrame:
@@ -39,7 +49,7 @@ def final_forecast(ds: Dataset, choice: dict[str, str], weeks=None, price_mode: 
     bias: backtest bias per series; adds `volume_forecast` = forecast / (1 + bias), the
     bias-corrected figure for order quantities (MAPE-optimal forecasts sit below the mean).
     """
-    weeks = pd.DatetimeIndex(weeks if weeks is not None else ds.future_weeks[:HORIZON])
+    weeks = pd.DatetimeIndex(weeks if weeks is not None else future_calendar(ds, HORIZON))
     out = []
     for s in ds.series:
         g = ds.get(s)

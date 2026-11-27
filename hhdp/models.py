@@ -17,6 +17,8 @@ trend     Holt's linear trend with damping, on log units (trend fades over the h
 seasonal  year-over-year: last year's same weeks (3-week smoothed) x growth factor
 price     ARIMAX(1,0,0) on log units: constant + log-price elasticity + Black-Friday /
           pre-Christmas effects, AR(1) errors for the level drift
+combo     geometric mean of the seasonal and price forecasts (forecast combination: the two
+          methods make different errors, so the average is more stable than either alone)
 
 SES and trend are fitted on log(1 + units): promotion spikes then move the level far less,
 and the back-transformed forecast estimates the *typical* (median) week, which is what MAPE
@@ -41,6 +43,7 @@ METHODS = {
     "trend": "Damped trend (Holt)",
     "seasonal": "Seasonal (year-over-year)",
     "price": "Price model (ARIMAX)",
+    "combo": "Combination (seasonal x price)",
 }
 
 
@@ -126,7 +129,15 @@ def _exog(p, flags, cols=None) -> pd.DataFrame:
     return X
 
 
-FUNCS = {"naive": naive, "ses": ses, "trend": trend, "seasonal": seasonal, "price": price}
+def combo(y, h, ctx=None):
+    """Geometric mean of the seasonal and price forecasts (on log1p scale, like the models)."""
+    f_s = seasonal(y, h, ctx)
+    f_p = price(y, h, ctx)
+    return _clip(np.expm1((np.log1p(f_s) + np.log1p(f_p)) / 2))
+
+
+FUNCS = {"naive": naive, "ses": ses, "trend": trend, "seasonal": seasonal, "price": price,
+         "combo": combo}
 
 
 def run(method: str, y, h, ctx=None):

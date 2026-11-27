@@ -254,3 +254,47 @@ def issues_frame(ds: Dataset) -> pd.DataFrame:
     f = pd.DataFrame(ds.issues)
     f["week"] = pd.to_datetime(f["week"])
     return f.sort_values(["type", "series", "week"]).reset_index(drop=True)
+
+
+def lifecycle(ds: Dataset, recent: int = 4, before: int = 13, low: float = 0.4,
+              high: float = 2.5) -> pd.DataFrame:
+    """Launch / gap / recent-level-change check per series (generic rules, no SKU knowledge).
+
+    launch        first week with sales is later than the first week in the file
+    gaps          runs of zero-sales weeks after launch (temporary gap vs. withdrawal)
+    recent level  median of the last `recent` weeks vs. median of the `before` weeks prior;
+                  below `low` -> possible withdrawal / phase-out, above `high` -> possible relaunch
+    """
+    rows = []
+    for s in ds.series:
+        g = ds.get(s)
+        y = g["Sales_units"].values
+        act = g["active"].values == 1
+        first = g.index[act][0] if act.any() else pd.NaT
+        z = (y == 0) & act
+        runs, run = [], 0
+        for v in z:
+            if v:
+                run += 1
+            elif run:
+                runs.append(run); run = 0
+        if run:
+            runs.append(run)
+        ya = y[act]
+        r_now = np.median(ya[-recent:]) if len(ya) >= recent else np.nan
+        r_before = np.median(ya[-recent - before:-recent]) if len(ya) >= recent + before else np.nan
+        ratio = r_now / r_before if r_before and r_before > 0 else np.nan
+        if len(runs) and z[-1]:
+            status = "no sales at the end of the history: possible withdrawal"
+        elif np.isfinite(ratio) and ratio < low:
+            status = f"last {recent} weeks at {ratio:.0%} of the previous level: possible phase-out"
+        elif np.isfinite(ratio) and ratio > high:
+            status = f"last {recent} weeks at {ratio:.1f}x the previous level: possible relaunch"
+        elif first is not pd.NaT and first > g.index[0]:
+            status = f"launched {first:%Y-%m-%d}; selling since"
+        else:
+            status = "selling throughout"
+        rows.append(dict(Series=s, First_sale=first, Zero_runs=len(runs),
+                         Longest_gap=max(runs) if runs else 0,
+                         Recent_vs_before=ratio, Status=status))
+    return pd.DataFrame(rows)

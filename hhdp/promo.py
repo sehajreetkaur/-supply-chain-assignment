@@ -6,7 +6,10 @@ reference price  Regular shelf price: centred 13-week rolling median of the pric
                  that are not deep discounts (two-pass, so promotions do not drag it down).
 promo week       Price at least `depth` (default 15 %) below the reference price.
 baseline units   Units we would have sold at the reference price in that week. Two estimates:
-                   * local   - median units of nearby (+-6 weeks) regular-price, non-event weeks
+                   * local   - median units of nearby (+-6 weeks) regular-price, non-event weeks,
+                               times the product's Black-Friday / pre-Christmas multiplier when the
+                               week falls in one of those windows (we sell more before the holidays
+                               anyway - that part of the lift is not caused by the price cut)
                    * model   - log-log regression with season and event terms, price set to ref
 break-even uplift  Extra units needed to keep revenue (or gross profit) unchanged:
                    revenue: ref/p - 1      profit: (ref - c)/(p - c) - 1, c = unit cost
@@ -43,6 +46,7 @@ def annotate(ds: Dataset, depth: float = 0.15) -> pd.DataFrame:
         out.append(g.reset_index())
     wk = pd.concat(out, ignore_index=True)
     wk = _add_model_baseline(wk)
+    wk["baseline_local"] = wk["baseline_local"] * wk["event_mult"]
     return wk
 
 
@@ -51,6 +55,7 @@ def _add_model_baseline(wk: pd.DataFrame) -> pd.DataFrame:
     wk = wk.copy()
     wk["baseline_model"] = np.nan
     wk["elasticity"] = np.nan
+    wk["event_mult"] = 1.0
     for prod, g in wk.groupby("Product"):
         g = g[(g["Sales_units"] > 0) & (g["Price"] > 0)].copy()
         if len(g) < 30:
@@ -67,7 +72,11 @@ def _add_model_baseline(wk: pd.DataFrame) -> pd.DataFrame:
         cf = g.copy(); cf["lp"] = 0.0
         resid_med = 0.0  # median back-transform (exp of mean log) -> unbiased for the median
         wk.loc[g.index, "baseline_model"] = np.exp(m.predict(cf) + resid_med)
-        wk.loc[wk["Product"] == prod, "elasticity"] = m.params["lp"]
+        rows = wk["Product"] == prod
+        wk.loc[rows, "elasticity"] = m.params["lp"]
+        # holiday lift at regular price, bounded so a noisy estimate cannot dominate
+        mult = np.exp(m.params["bf"] * wk.loc[rows, "bf"] + m.params["xmas"] * wk.loc[rows, "xmas"])
+        wk.loc[rows, "event_mult"] = np.clip(mult, 0.5, 3.0)
     return wk
 
 
@@ -116,7 +125,7 @@ def promo_events(wk: pd.DataFrame, margin: float = 0.40, baseline: str = "baseli
     ev["post_dip"] = np.where(ev["next_promo"] == 0, ev["next_units"] / ev["next_base"] - 1, np.nan)
     ev["pays_revenue"] = ev["rev_gain"] > 0
     ev["pays_profit"] = ev["profit_gain"] > 0
-    ev["event"] = np.select([ev["bf"] == 1, ev["xmas"] == 1], ["Black Friday window", "pre-Christmas"], "")
+    ev["event"] = np.select([ev["bf"] == 1, ev["xmas"] == 1], ["Black Friday", "pre-Christmas"], "")
     cols = ["Series", "Region", "Product", "Week", "event", "Price", "ref_price", "discount", "Sales_units",
             "baseline", "baseline_local", "baseline_model", "extra_units", "uplift", "breakeven_rev",
             "breakeven_profit", "rev_promo", "rev_base", "rev_gain", "profit_gain", "pays_revenue",
