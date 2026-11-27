@@ -65,6 +65,13 @@ def main(args: list[str]) -> None:
     wide.to_csv(OUT / "forecast_13w.csv")
     print(f"\nwrote {OUT / 'forecast_13w.csv'}\n", wide.to_string())
 
+    # 52-week outlook for the planner (same methods, regular-price assumption)
+    fc52 = PL.final_forecast(ds, choice, weeks=PL.future_calendar(ds, 52), bias=bias)
+    o52 = fc52.assign(Forecast_units=fc52["forecast"].round().astype(int),
+                      Week=fc52["Week"].dt.strftime("%Y-%m-%d"), Method=fc52["method"].map(METHODS))
+    o52[["Series", "Region", "Product", "Week", "Forecast_units", "assumed_price", "Method"]].rename(
+        columns={"assumed_price": "Assumed_price_eur"}).to_csv(OUT / "forecast_52w_long.csv", index=False)
+
     if "--no-figures" not in sys.argv:
         from figures import make_figures
         make_figures(ds, R, fc, OUT / "figures")

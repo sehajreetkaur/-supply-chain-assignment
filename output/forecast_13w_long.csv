@@ -1,30 +1,30 @@
 Series,Region,Product,Week,Forecast_units,Assumed_price_eur,Method,Volume_forecast_units
-North 1,North,1,2022-04-11,612,32.44536945812808,Price model (ARIMAX),651
-North 1,North,1,2022-04-18,637,32.44536945812808,Price model (ARIMAX),677
-North 1,North,1,2022-04-25,640,32.44536945812808,Price model (ARIMAX),681
-North 1,North,1,2022-05-02,641,32.44536945812808,Price model (ARIMAX),682
-North 1,North,1,2022-05-09,641,32.44536945812808,Price model (ARIMAX),682
-North 1,North,1,2022-05-16,641,32.44536945812808,Price model (ARIMAX),682
-North 1,North,1,2022-05-23,641,32.44536945812808,Price model (ARIMAX),682
-North 1,North,1,2022-05-30,641,32.44536945812808,Price model (ARIMAX),682
-North 1,North,1,2022-06-06,641,32.44536945812808,Price model (ARIMAX),682
-North 1,North,1,2022-06-13,641,32.44536945812808,Price model (ARIMAX),682
-North 1,North,1,2022-06-20,641,32.44536945812808,Price model (ARIMAX),682
-North 1,North,1,2022-06-27,641,32.44536945812808,Price model (ARIMAX),682
-North 1,North,1,2022-07-04,641,32.44536945812808,Price model (ARIMAX),682
-South 1,South,1,2022-04-11,764,30.92441489361702,Price model (ARIMAX),870
-South 1,South,1,2022-04-18,782,30.92441489361702,Price model (ARIMAX),892
-South 1,South,1,2022-04-25,785,30.92441489361702,Price model (ARIMAX),894
-South 1,South,1,2022-05-02,785,30.92441489361702,Price model (ARIMAX),894
-South 1,South,1,2022-05-09,785,30.92441489361702,Price model (ARIMAX),894
-South 1,South,1,2022-05-16,785,30.92441489361702,Price model (ARIMAX),894
-South 1,South,1,2022-05-23,785,30.92441489361702,Price model (ARIMAX),894
-South 1,South,1,2022-05-30,785,30.92441489361702,Price model (ARIMAX),894
-South 1,South,1,2022-06-06,785,30.92441489361702,Price model (ARIMAX),894
-South 1,South,1,2022-06-13,785,30.92441489361702,Price model (ARIMAX),894
-South 1,South,1,2022-06-20,785,30.92441489361702,Price model (ARIMAX),894
-South 1,South,1,2022-06-27,785,30.92441489361702,Price model (ARIMAX),894
-South 1,South,1,2022-07-04,785,30.92441489361702,Price model (ARIMAX),894
+North 1,North,1,2022-04-11,700,32.44536945812808,Combination (seasonal x price),777
+North 1,North,1,2022-04-18,655,32.44536945812808,Combination (seasonal x price),726
+North 1,North,1,2022-04-25,494,32.44536945812808,Combination (seasonal x price),548
+North 1,North,1,2022-05-02,406,32.44536945812808,Combination (seasonal x price),451
+North 1,North,1,2022-05-09,657,32.44536945812808,Combination (seasonal x price),729
+North 1,North,1,2022-05-16,457,32.44536945812808,Combination (seasonal x price),507
+North 1,North,1,2022-05-23,445,32.44536945812808,Combination (seasonal x price),493
+North 1,North,1,2022-05-30,456,32.44536945812808,Combination (seasonal x price),506
+North 1,North,1,2022-06-06,456,32.44536945812808,Combination (seasonal x price),506
+North 1,North,1,2022-06-13,456,32.44536945812808,Combination (seasonal x price),506
+North 1,North,1,2022-06-20,456,32.44536945812808,Combination (seasonal x price),506
+North 1,North,1,2022-06-27,550,32.44536945812808,Combination (seasonal x price),611
+North 1,North,1,2022-07-04,550,32.44536945812808,Combination (seasonal x price),611
+South 1,South,1,2022-04-11,838,30.92441489361702,Combination (seasonal x price),965
+South 1,South,1,2022-04-18,775,30.92441489361702,Combination (seasonal x price),893
+South 1,South,1,2022-04-25,601,30.92441489361702,Combination (seasonal x price),692
+South 1,South,1,2022-05-02,501,30.92441489361702,Combination (seasonal x price),577
+South 1,South,1,2022-05-09,777,30.92441489361702,Combination (seasonal x price),895
+South 1,South,1,2022-05-16,558,30.92441489361702,Combination (seasonal x price),643
+South 1,South,1,2022-05-23,554,30.92441489361702,Combination (seasonal x price),639
+South 1,South,1,2022-05-30,558,30.92441489361702,Combination (seasonal x price),643
+South 1,South,1,2022-06-06,558,30.92441489361702,Combination (seasonal x price),643
+South 1,South,1,2022-06-13,558,30.92441489361702,Combination (seasonal x price),643
+South 1,South,1,2022-06-20,584,30.92441489361702,Combination (seasonal x price),673
+South 1,South,1,2022-06-27,696,30.92441489361702,Combination (seasonal x price),802
+South 1,South,1,2022-07-04,696,30.92441489361702,Combination (seasonal x price),802
 North 2,North,2,2022-04-11,447,29.05,Price model (ARIMAX),904
 North 2,North,2,2022-04-18,462,29.05,Price model (ARIMAX),936
 North 2,North,2,2022-04-25,467,29.05,Price model (ARIMAX),944
@@ -51,32 +51,32 @@ South 2,South,2,2022-06-13,580,26.77009505703422,Price model (ARIMAX),1149
 South 2,South,2,2022-06-20,580,26.77009505703422,Price model (ARIMAX),1149
 South 2,South,2,2022-06-27,580,26.77009505703422,Price model (ARIMAX),1149
 South 2,South,2,2022-07-04,580,26.77009505703422,Price model (ARIMAX),1149
-North 3,North,3,2022-04-11,812,33.89260869565218,Seasonal (year-over-year),1090
-North 3,North,3,2022-04-18,1500,33.89260869565218,Seasonal (year-over-year),2014
-North 3,North,3,2022-04-25,1500,33.89260869565218,Seasonal (year-over-year),2014
-North 3,North,3,2022-05-02,824,33.89260869565218,Seasonal (year-over-year),1106
-North 3,North,3,2022-05-09,824,33.89260869565218,Seasonal (year-over-year),1106
-North 3,North,3,2022-05-16,1760,33.89260869565218,Seasonal (year-over-year),2363
-North 3,North,3,2022-05-23,824,33.89260869565218,Seasonal (year-over-year),1106
-North 3,North,3,2022-05-30,698,33.89260869565218,Seasonal (year-over-year),937
-North 3,North,3,2022-06-06,640,33.89260869565218,Seasonal (year-over-year),859
-North 3,North,3,2022-06-13,600,33.89260869565218,Seasonal (year-over-year),806
-North 3,North,3,2022-06-20,600,33.89260869565218,Seasonal (year-over-year),806
-North 3,North,3,2022-06-27,604,33.89260869565218,Seasonal (year-over-year),811
-North 3,North,3,2022-07-04,604,33.89260869565218,Seasonal (year-over-year),811
-South 3,South,3,2022-04-11,806,32.25862483311082,Seasonal (year-over-year),1328
-South 3,South,3,2022-04-18,806,32.25862483311082,Seasonal (year-over-year),1328
-South 3,South,3,2022-04-25,806,32.25862483311082,Seasonal (year-over-year),1328
-South 3,South,3,2022-05-02,838,32.25862483311082,Seasonal (year-over-year),1381
-South 3,South,3,2022-05-09,1120,32.25862483311082,Seasonal (year-over-year),1845
-South 3,South,3,2022-05-16,2140,32.25862483311082,Seasonal (year-over-year),3526
-South 3,South,3,2022-05-23,1120,32.25862483311082,Seasonal (year-over-year),1845
-South 3,South,3,2022-05-30,838,32.25862483311082,Seasonal (year-over-year),1381
-South 3,South,3,2022-06-06,808,32.25862483311082,Seasonal (year-over-year),1331
-South 3,South,3,2022-06-13,772,32.25862483311082,Seasonal (year-over-year),1272
-South 3,South,3,2022-06-20,772,32.25862483311082,Seasonal (year-over-year),1272
-South 3,South,3,2022-06-27,772,32.25862483311082,Seasonal (year-over-year),1272
-South 3,South,3,2022-07-04,842,32.25862483311082,Seasonal (year-over-year),1387
+North 3,North,3,2022-04-11,835,33.89260869565218,Combination (seasonal x price),1297
+North 3,North,3,2022-04-18,1038,33.89260869565218,Combination (seasonal x price),1612
+North 3,North,3,2022-04-25,994,33.89260869565218,Combination (seasonal x price),1543
+North 3,North,3,2022-05-02,721,33.89260869565218,Combination (seasonal x price),1119
+North 3,North,3,2022-05-09,713,33.89260869565218,Combination (seasonal x price),1108
+North 3,North,3,2022-05-16,1038,33.89260869565218,Combination (seasonal x price),1611
+North 3,North,3,2022-05-23,708,33.89260869565218,Combination (seasonal x price),1099
+North 3,North,3,2022-05-30,651,33.89260869565218,Combination (seasonal x price),1011
+North 3,North,3,2022-06-06,623,33.89260869565218,Combination (seasonal x price),967
+North 3,North,3,2022-06-13,603,33.89260869565218,Combination (seasonal x price),936
+North 3,North,3,2022-06-20,603,33.89260869565218,Combination (seasonal x price),936
+North 3,North,3,2022-06-27,605,33.89260869565218,Combination (seasonal x price),939
+North 3,North,3,2022-07-04,605,33.89260869565218,Combination (seasonal x price),939
+South 3,South,3,2022-04-11,932,32.25862483311082,Combination (seasonal x price),1662
+South 3,South,3,2022-04-18,846,32.25862483311082,Combination (seasonal x price),1509
+South 3,South,3,2022-04-25,808,32.25862483311082,Combination (seasonal x price),1441
+South 3,South,3,2022-05-02,806,32.25862483311082,Combination (seasonal x price),1438
+South 3,South,3,2022-05-09,922,32.25862483311082,Combination (seasonal x price),1645
+South 3,South,3,2022-05-16,1269,32.25862483311082,Combination (seasonal x price),2263
+South 3,South,3,2022-05-23,916,32.25862483311082,Combination (seasonal x price),1633
+South 3,South,3,2022-05-30,791,32.25862483311082,Combination (seasonal x price),1411
+South 3,South,3,2022-06-06,777,32.25862483311082,Combination (seasonal x price),1385
+South 3,South,3,2022-06-13,759,32.25862483311082,Combination (seasonal x price),1354
+South 3,South,3,2022-06-20,759,32.25862483311082,Combination (seasonal x price),1353
+South 3,South,3,2022-06-27,759,32.25862483311082,Combination (seasonal x price),1353
+South 3,South,3,2022-07-04,792,32.25862483311082,Combination (seasonal x price),1413
 North 4,North,4,2022-04-11,868,33.65505912162162,Price model (ARIMAX),1214
 North 4,North,4,2022-04-18,739,33.65505912162162,Price model (ARIMAX),1033
 North 4,North,4,2022-04-25,677,33.65505912162162,Price model (ARIMAX),947
