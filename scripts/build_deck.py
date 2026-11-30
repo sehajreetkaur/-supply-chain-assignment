@@ -127,7 +127,28 @@ def load():
     d["fc"] = pd.read_csv(OUT / "forecast_13w_long.csv", parse_dates=["Week"])
     d["hist"] = pd.read_csv(ROOT / "data" / "sales_price_long.csv", parse_dates=["Week"]).dropna(
         subset=["Sales_units"])
+    d["da"] = pd.read_csv(OUT / "discount_advice.csv")
+    d["ms"] = pd.read_csv(OUT / "margin_sensitivity.csv")
+    d["vs"] = pd.read_csv(OUT / "validation_holdout.csv")
+    sc = OUT / "demand_scenarios_13w.csv"
+    d["sc"] = pd.read_csv(sc, parse_dates=["Week"]) if sc.exists() else pd.DataFrame()
     return d
+
+
+def style_table(tb, rows, cols, size=10, right=()):
+    for r_ in range(rows):
+        for c_ in range(cols):
+            cell = tb.cell(r_, c_)
+            cell.margin_left = cell.margin_right = Inches(0.05)
+            cell.margin_top = cell.margin_bottom = Inches(0.02)
+            for par in cell.text_frame.paragraphs:
+                par.alignment = PP_ALIGN.RIGHT if c_ in right else PP_ALIGN.LEFT
+                for run in par.runs:
+                    run.font.size = Pt(size); run.font.name = FONT
+                    run.font.bold = r_ == 0
+                    run.font.color.rgb = WHITE if r_ == 0 else GREY
+            cell.fill.solid()
+            cell.fill.fore_color.rgb = NAVY if r_ == 0 else (LIGHT if r_ % 2 else WHITE)
 
 
 def build():
@@ -138,7 +159,9 @@ def build():
     mape_sel = sel["MAPE"].mean()
     mape_naive = met[met["method"] == "naive"]["MAPE"].mean()
     fc_tot = fc["Forecast_units"].sum()
-    vol_tot = fc["Volume_forecast_units"].sum()
+    from hhdp.models import METHODS, SHORT
+    sel_prod = sel.assign(P=sel["Series"].str.split().str[1]).drop_duplicates("P").set_index("P")["best_method"]
+    da, ms, vs, sc = d["da"], d["ms"], d["vs"], d["sc"]
     ly = hist[(hist["Week"] >= fc["Week"].min() - pd.Timedelta(weeks=52)) &
               (hist["Week"] <= fc["Week"].max() - pd.Timedelta(weeks=52))]["Sales_units"].sum()
 
@@ -152,7 +175,7 @@ def build():
     text(s, Inches(0.6), Inches(0.9), Inches(4.3), Inches(0.4), ["HAFEN & HOME · BUYING MEETING"],
          size=12, color=ORANGE, bold=True)
     text(s, Inches(0.6), Inches(1.4), Inches(4.3), Inches(2.6),
-         ["Do price cuts pay off – and what should we order?"], size=34, color=WHITE, bold=True)
+         ["Do price cuts pay off – and what will we sell?"], size=34, color=WHITE, bold=True)
     text(s, Inches(0.6), Inches(4.3), Inches(4.3), Inches(2.2),
          ["Demand planning suite, sales & price analysis and 13-week forecast",
           ("10 weekly series · 5 product groups × North / South · 6 Jul 2020 – 4 Apr 2022 · "
@@ -168,16 +191,17 @@ def build():
          f"{evr['discount'].median():.0%} lifted units by {evr['uplift'].median():+.0%}, enough to grow revenue in "
          f"{evr['pays_revenue'].mean():.0%} of weeks but gross profit in only {evr['pays_profit'].mean():.0%} "
          f"(50% margin assumed)."),
-        ("Depth decides it: keep discounts at or below ~25%.",
-         f"Cuts of 15–25% paid in profit {pr.iloc[0]:.0%} of the time; deeper than 35% never did."),
+        ("Depth and margin decide it.",
+         f"Cuts of 15–25% paid in profit {pr.iloc[0]:.0%} of the time; deeper than 35% never did. All cuts together "
+         f"only pay at a ~60% gross margin – the maximum sensible discount per margin is on slide 7."),
         ("Both are right about the holidays.",
          f"Demand rises before Black Friday and Christmas even at regular price (×1.3–1.9 for most groups), "
          f"yet holiday price cuts still beat that baseline: {hol['pays_profit'].mean():.0%} paid in profit. "
          f"The same promotions worked in both regions."),
-        ("Order ~{:,.0f} units for the next 13 weeks.".format(round(fc_tot, -2)),
-         f"Point forecast {fc_tot:,.0f} (last year {ly:,.0f}); plan stock on the volume view of "
-         f"{vol_tot:,.0f} that includes promotion spikes. Backtest MAPE {mape_sel:.0%} vs {mape_naive:.0%} naive. "
-         f"Group 5 looks like it is being phased out – confirm before ordering."),
+        ("Expected sales: ~{:,.0f} units in the next 13 weeks.".format(round(fc_tot, -2)),
+         f"Sales forecast at regular price (last year {ly:,.0f}); backtest MAPE {mape_sel:.0%} vs {mape_naive:.0%} "
+         f"naive. Group 5 is uncertain (scenarios on slide 10). Order quantities also need stock, open "
+         f"orders and lead times – not part of this data."),
     ]
     y = Inches(1.35)
     for i, (head, body) in enumerate(answers):
@@ -202,7 +226,8 @@ def build():
          f"duplicates or calendar gaps; 13 empty weeks = forecast horizon.", dict(bullet=True)),
         (f"**Group 5 starts late** (31 Aug 2020): leading zeros = not yet listed, so its history starts "
          f"at the first sale. The two zero weeks after launch are kept as gaps.", dict(bullet=True)),
-        (f"**{n_imp} weeks with sales but no price** → interpolated from neighbouring weeks and flagged. "
+        (f"**{n_imp} weeks with sales but no price** → last known earlier price (never a later week, so "
+         f"the backtest cannot look ahead), flagged. Missing sales would stay missing, not zero. "
          f"Missing price with zero sales is expected (no transactions).", dict(bullet=True)),
         (f"**{n_out} unusual weeks** (robust z-score) are mostly real promotions and holiday peaks: kept, "
          f"but excluded when estimating the regular-price level.", dict(bullet=True)),
@@ -342,37 +367,57 @@ def build():
         size=11.5, color=GREY, fill=LIGHT, inset=0.12)
 
     # ----------------------------------------------------------------------- 7 depth & margin
-    s = header(prs, "Shallow cuts in the right weeks pay – deep cuts destroy margin",
+    s = header(prs, "Whether a price cut pays depends on margin and depth",
                "3 · When does a discount pay?", 7)
-    picture(s, FIG / "06_discount_depth.png", MARGIN, Inches(1.45), Inches(5.2), Inches(3.75))
-    picture(s, FIG / "08_margin_sensitivity.png", Inches(5.9), Inches(1.45), Inches(5.2), Inches(3.75))
-    e1 = el.set_index("Product")
-    text(s, MARGIN, Inches(5.35), Inches(12.3), Inches(1.7), [
-        (f"**Depth:** the median uplift stays at roughly +115–140% whatever the discount, while the uplift needed "
-         f"rises steeply (+25% at 20% off, +67% at 40% off, +150% at 60% off for revenue, far more for profit). "
-         f"Above ~35% off no cut paid in profit.", dict(bullet=True)),
-        (f"**Margin:** at 50% gross margin all cuts in groups 1 and 3 together cost "
-         f"{abs(evr['profit_gain'].sum()) / 1e3:,.0f} k€ of gross profit vs selling at regular price; they "
-         f"break even only at ~55–60% margin. Ask Finance for the real margins before agreeing promotion budgets.",
+    picture(s, FIG / "06_discount_depth.png", MARGIN, Inches(1.4), Inches(4.15), Inches(3.1))
+    picture(s, FIG / "08_margin_sensitivity.png", Inches(4.75), Inches(1.4), Inches(4.15), Inches(3.1))
+    groups = sorted(da["Product"].astype(str).unique())
+    margins = sorted(da["margin"].unique())
+    cols = 1 + 2 * len(groups)
+    tb = s.shapes.add_table(len(margins) + 1, cols, Inches(9.05), Inches(1.45), Inches(3.8),
+                            Inches(0.36) * (len(margins) + 1)).table
+    tb.cell(0, 0).text = "Margin"
+    for k, gname in enumerate(groups):
+        tb.cell(0, 1 + 2 * k).text = f"G{gname} elasticity"
+        tb.cell(0, 2 + 2 * k).text = f"G{gname} observed"
+    for i, m in enumerate(margins, start=1):
+        tb.cell(i, 0).text = f"{m:.0%}"
+        for k, gname in enumerate(groups):
+            r = da[(da["Product"].astype(str) == gname) & (da["margin"] == m)].iloc[0]
+            tb.cell(i, 1 + 2 * k).text = "none" if r["max_discount_elasticity"] <= 0 else f"≤{r['max_discount_elasticity']:.0%}"
+            tb.cell(i, 2 + 2 * k).text = str(r["max_discount_observed"]).replace("up to ", "≤")
+    style_table(tb, len(margins) + 1, cols, size=10)
+    text(s, Inches(9.05), Inches(1.45) + Inches(0.36) * (len(margins) + 1) + Inches(0.08), Inches(3.8), Inches(1.6), [
+        ("Maximum discount that still breaks even on gross profit. **Elasticity**: if demand follows the "
+         "group's average price elasticity. **Observed**: deepest discount band where ≥ 50% of real "
+         "promotion weeks paid off.", dict(size=10)),
+    ])
+    mg = ms[(ms["level"] == "group") & ms["Product"].astype(str).isin(groups)]
+    pays = mg[mg["pays_overall"]].groupby("Product")["margin"].min()
+    e1 = el.set_index(el["Product"].astype(str))
+    text(s, MARGIN, Inches(4.75), Inches(12.3), Inches(2.3), [
+        ("**Margin sensitivity:** all price cuts of groups " + " & ".join(groups) + " together lose gross profit at "
+         "30–50% margin and only pay at " + ", ".join(f"group {p_}: ≥{v:.0%}" for p_, v in pays.items()) +
+         " (sensitivity table and CSV in the suite, tab ③). Ask Finance for the real margins before agreeing budgets.",
          dict(bullet=True)),
-        (f"**Elasticity:** group 1 {e1.loc[1, 'elasticity']:.1f}, group 3 {e1.loc[3, 'elasticity']:.1f} "
-         f"(log-log, both regions): price-sensitive, but promotion weeks lift sales more than the "
-         f"average elasticity implies – customers respond to the event, not just the price.", dict(bullet=True)),
-    ], size=12.5)
-    text(s, Inches(11.25), Inches(1.6), Inches(1.6), Inches(3.4), [
-        ("Proposal", dict(size=13, bold=True, color=WHITE)),
-        ("Cap discounts at ~25%", dict(size=12, color=WHITE, bullet=True)),
-        ("Concentrate cuts in Black Friday / pre-Christmas", dict(size=12, color=WHITE, bullet=True)),
-        ("Stop deep cuts in group 1", dict(size=12, color=WHITE, bullet=True)),
-    ], fill=GREEN, inset=0.12)
+        ("**By the average elasticity no discount breaks even on profit** at any margin up to 60% (group 1 "
+         f"{e1.loc['1', 'elasticity']:.1f}, group 3 {e1.loc['3', 'elasticity']:.1f}: demand rises less than the "
+         "margin falls). **Real promotion weeks did better** – display, advertising and the event lift sales far beyond the "
+         "price effect: observed cuts paid up to 25% in group 3 (35% at 60% margin) and up to 25–35% in group 1 "
+         "at 40–60% margin (none at 30%).",
+         dict(bullet=True)),
+        ("**Advice:** treat ~25% as the upper limit for a promotion that must pay for itself, only with promotion "
+         "support (not a silent price cut), and preferably in the Black Friday / pre-Christmas windows; stop deeper cuts.",
+         dict(bullet=True)),
+    ], size=12)
 
     # ----------------------------------------------------------------------- 8 suite
     s = header(prs, "The planning suite: one question per tab, from import to download",
                "4 · Demand planning suite", 8)
-    shots = [("app_1_data.png", "① Data check – can I trust the data?"),
-             ("app_3b_promo_detail.png", "③ Price cuts – did this promotion pay?"),
-             ("app_4_accuracy.png", "④ Forecast accuracy – which method was right?"),
-             ("app_5_forecast.png", "⑤ Forecast – what do we order?")]
+    shots = [("app_3b_promo_detail.png", "③ Price cuts – did this promotion pay?"),
+             ("app_3c_promo_robust.png", "③ Is the verdict robust? Baselines and margins"),
+             ("app_4_accuracy.png", "④ Accuracy – 15 methods, fallbacks shown"),
+             ("app_5b_group5.png", "⑤ Forecast – with low / high scenarios")]
     sw, sh_ = Inches(4.05), Inches(2.48)
     for k, (f, cap) in enumerate(shots):
         cx = MARGIN + (k % 2) * (sw + Inches(0.15))
@@ -382,109 +427,115 @@ def build():
         text(s, cx, cy + sh_ + Inches(0.02), sw, Inches(0.3), [cap], size=10.5, color=NAVY, bold=True)
     text(s, Inches(8.9), Inches(1.45), Inches(3.95), Inches(5.6), [
         ("How a planner uses it", dict(size=14, bold=True, color=NAVY)),
-        ("**Import**: sample data, one long file, or the two wide files (sales + prices) – matched by week "
-         "and series automatically; empty weeks at the end = forecast horizon.", dict(bullet=True)),
+        ("**Import**: sample data, one long file or the two wide files – CSV, .xls or .xlsx; matched by week "
+         "and series; **checked first** (dates, negatives, non-numeric values, duplicates).", dict(bullet=True)),
         ("**Select** a product group and region in the sidebar; every tab follows.", dict(bullet=True)),
         ("① **Data check**: coverage, filled prices, gaps, unusual weeks, launch / phase-out status.",
          dict(bullet=True)),
         ("② **Sales history**: units vs price with promotions and holidays marked; shares; seasonal index.",
          dict(bullet=True)),
-        ("③ **Price cuts**: regular-price estimate, uplift vs break-even per week, region comparison, "
-         "margin and threshold adjustable.", dict(bullet=True)),
-        ("④ **Forecast accuracy**: 6 methods backtested; MAPE, bias (too high / too low), past forecasts vs actuals.",
-         dict(bullet=True)),
-        ("⑤ **Forecast**: recommended method, price assumption, 52-week view, 13-week CSV download.",
-         dict(bullet=True)),
+        ("③ **Price cuts**: regular-price estimate, uplift vs break-even per week, other region, verdict under "
+         "4 baselines, profit at 30–60% margin, maximum discount.", dict(bullet=True)),
+        ("④ **Accuracy**: 15 methods backtested; MAPE, bias, fallbacks labelled; pooled vs per-series best; "
+         "out-of-sample check.", dict(bullet=True)),
+        ("⑤ **Forecast**: official method, price assumption, 52-week view, low / high scenarios, your own "
+         "scenario (planned promotion, adjustment); CSV exports in every tab.", dict(bullet=True)),
         ("Runs in the browser from one HTML file (no install); no SKU-specific text – all messages are "
          "generated from the data.", dict(size=11, color=GREY)),
     ], size=11.5, spacing=4)
 
     # ----------------------------------------------------------------------- 9 accuracy
-    s = header(prs, f"Six methods tested on the same history: price-aware models cut the error to {mape_sel:.0%}",
+    s = header(prs, f"15 methods tested on the same history: the selected ones average {mape_sel:.0%} MAPE",
                "5 · Forecast methods & accuracy", 9)
-    picture(s, FIG / "09_accuracy.png", MARGIN, Inches(1.4), Inches(5.9), Inches(4.2))
-    picture(s, FIG / "10_bias.png", Inches(6.55), Inches(1.4), Inches(3.4), Inches(2.4))
+    picture(s, FIG / "09_accuracy.png", MARGIN, Inches(1.35), Inches(8.3), Inches(3.75))
     mean = met.groupby("method")["MAPE"].mean()
-    text(s, Inches(6.55), Inches(3.95), Inches(3.4), Inches(3.1), [
-        ("Average MAPE, 10 series", dict(size=13, bold=True, color=NAVY)),
-        *[(f"{lab}: **{mean[m]:.0%}**", dict(size=11.5, spacing=2)) for m, lab in
-          [("naive", "Naive"), ("ses", "Exp. smoothing"), ("trend", "Damped trend"),
-           ("seasonal", "Seasonal"), ("price", "Price model (ARIMAX)"), ("combo", "Combination")]],
-        (f"Selected per group: **{mape_sel:.0%}**", dict(size=12, color=GREEN, bold=True)),
-    ])
-    text(s, Inches(10.15), Inches(1.4), Inches(2.7), Inches(5.7), [
+    vsum = vs.groupby("window")[["chosen_MAPE", "official_MAPE", "hindsight_best_MAPE", "naive_MAPE"]].mean()
+    choice_txt = "; ".join(f"group {p_}: {SHORT[m]}" for p_, m in sel_prod.sort_index().items())
+    fb = met[(met["method"] == "seasonal")]["Fallback_share"].mean()
+    text(s, Inches(9.0), Inches(1.35), Inches(3.85), Inches(5.7), [
         ("How we tested", dict(size=13, bold=True, color=NAVY)),
-        ("Rolling origin: forecast 13 weeks ahead from every 4th week (11 origins), only with data known "
-         "at the time; same weeks for every method.", dict(size=11)),
+        ("Rolling origin: 13 weeks ahead from every 4th week (11 origins), only with data known at the time; "
+         "same weeks for every method; missing weeks excluded.", dict(size=10.5)),
         ("Methods", dict(size=13, bold=True, color=NAVY)),
-        ("Naive · SES · damped Holt trend (log units) · seasonal year-over-year × growth · "
-         "**ARIMAX**: log units on log price + holiday flags, AR(1) · **combination** of seasonal and ARIMAX.",
-         dict(size=11)),
+        ("The brief's five (naive, SES, damped trend, seasonal year-over-year, ARIMAX) plus combinations, "
+         "a price model that drops a positive price effect, and simple level methods. **Promotion weeks "
+         "(≥15% below regular price) are replaced by nearby regular-week medians before the seasonal "
+         "pattern is built** – last year's promotions are not copied into this year.", dict(size=10.5)),
         ("Choice", dict(size=13, bold=True, color=NAVY)),
-        ("Lowest MAPE averaged over both regions of a group → one method per group. Combination for "
-         "groups 1 & 3, ARIMAX for 2 & 4, seasonal for 5.", dict(size=11)),
-        ("Bias", dict(size=13, bold=True, color=NAVY)),
-        ("All methods forecast below total volume: MAPE rewards hitting the typical week, not the "
-         "promotion spikes. The suite shows a bias-corrected **volume view** for ordering.", dict(size=11)),
-    ])
+        (f"Lowest MAPE averaged over both regions → one method per group: {choice_txt}. Best per single "
+         f"series is shown in the suite for information. Fallbacks are labelled: e.g. seasonal needs 65 weeks and "
+         f"ran as SES in {fb:.0%} of origins.", dict(size=10.5)),
+        ("Out-of-sample check", dict(size=13, bold=True, color=NAVY)),
+        (f"Choosing with earlier data only and scoring on the **last 13 known weeks**: "
+         f"{vsum.loc['Last 13 known weeks', 'chosen_MAPE']:.0%} (naive {vsum.loc['Last 13 known weeks', 'naive_MAPE']:.0%}); "
+         f"on the **same season last year**: {vsum.loc['Same season last year', 'chosen_MAPE']:.0%} "
+         f"(naive {vsum.loc['Same season last year', 'naive_MAPE']:.0%}). Expect real errors above the "
+         f"backtest's {mape_sel:.0%}.", dict(size=10.5)),
+    ], spacing=3)
+    text(s, MARGIN, Inches(5.25), Inches(8.3), Inches(1.75), [
+        ("Average MAPE over 10 series: " + " · ".join(f"{SHORT[m]} **{mean[m]:.0%}**" for m in
+                                                      ["naive", "ses", "trend", "seasonal", "price", "combo"]) +
+         " · cleaned / combined: " + " · ".join(f"{SHORT[m]} **{mean[m]:.0%}**" for m in
+                                                ["seasonal_clean", "price_neg", "combo_clean", "mape_weighted"]),
+         dict(size=11)),
+        ("**Bias:** almost every method forecasts below total volume (average bias "
+         f"{met.groupby('method')['Bias'].mean().drop(['naive', 'recent_mean']).min():.0%} to "
+         f"{met.groupby('method')['Bias'].mean().drop(['naive', 'recent_mean']).max():.0%}; group 5's winter weeks "
+         "pull it down) – MAPE rewards hitting the typical week, not the promotion spikes.", dict(size=11)),
+    ], spacing=4)
 
     # ----------------------------------------------------------------------- 10 forecast
-    s = header(prs, f"13-week forecast: {fc_tot:,.0f} units at regular price – plan stock on ~{round(vol_tot, -3):,.0f}",
+    s = header(prs, f"13-week sales forecast: {fc_tot:,.0f} units at regular price",
                "6 · Forecast for the buying meeting", 10)
-    picture(s, FIG / "11_forecast.png", MARGIN, Inches(1.35), Inches(8.4), Inches(3.5))
-    t = fc.groupby("Series").agg(fc=("Forecast_units", "sum"), vol=("Volume_forecast_units", "sum"),
-                                 price=("Assumed_price_eur", "first"), m=("Method", "first"))
-    lyr = hist.set_index("Week")
+    picture(s, FIG / "11_forecast.png", MARGIN, Inches(1.3), Inches(8.4), Inches(3.15))
+    t = fc.groupby("Series").agg(fc=("Forecast_units", "sum"), m=("Method", "first"))
     ly_s = hist[(hist["Week"] >= fc["Week"].min() - pd.Timedelta(weeks=52)) &
                 (hist["Week"] <= fc["Week"].max() - pd.Timedelta(weeks=52))].groupby("Series")["Sales_units"].sum()
     t["ly"] = ly_s
+    inv = {v: k for k, v in METHODS.items()}
     order = sorted(t.index, key=lambda x: (x.split()[1], x))
     rows = len(order) + 2
-    tb = s.shapes.add_table(rows, 5, Inches(9.05), Inches(1.4), Inches(3.8), Inches(0.28) * rows).table
-    heads = ["Series", "13 wks", "Last yr", "Volume", "Method"]
-    for j, hname in enumerate(heads):
+    tb = s.shapes.add_table(rows, 4, Inches(9.05), Inches(1.35), Inches(3.8), Inches(0.27) * rows).table
+    for j, hname in enumerate(["Series", "13 wks", "Last yr", "Method"]):
         tb.cell(0, j).text = hname
-    short = {"Combination (seasonal x price)": "Combo", "Price model (ARIMAX)": "ARIMAX",
-             "Seasonal (year-over-year)": "Seasonal"}
     for i, sname in enumerate(order, start=1):
         r = t.loc[sname]
-        for j, v in enumerate([sname, f"{r['fc']:,.0f}", f"{r['ly']:,.0f}", f"{r['vol']:,.0f}",
-                               short.get(r["m"], r["m"])]):
+        for j, v in enumerate([sname, f"{r['fc']:,.0f}", f"{r['ly']:,.0f}", SHORT.get(inv.get(r["m"]), r["m"])]):
             tb.cell(i, j).text = v
-    for j, v in enumerate(["Total", f"{t['fc'].sum():,.0f}", f"{t['ly'].sum():,.0f}", f"{t['vol'].sum():,.0f}", ""]):
+    for j, v in enumerate(["Total", f"{t['fc'].sum():,.0f}", f"{t['ly'].sum():,.0f}", ""]):
         tb.cell(rows - 1, j).text = v
-    tb.columns[0].width = Inches(0.85); tb.columns[4].width = Inches(0.8)
-    for j in (1, 2, 3):
-        tb.columns[j].width = Inches(0.72)
-    for r_ in range(rows):
-        for c_ in range(5):
-            cell = tb.cell(r_, c_)
-            cell.margin_left = cell.margin_right = Inches(0.04)
-            cell.margin_top = cell.margin_bottom = Inches(0.01)
-            for par in cell.text_frame.paragraphs:
-                par.alignment = PP_ALIGN.RIGHT if c_ in (1, 2, 3) else PP_ALIGN.LEFT
-                for run in par.runs:
-                    run.font.size = Pt(10); run.font.name = FONT
-                    run.font.bold = r_ in (0, rows - 1)
-                    run.font.color.rgb = WHITE if r_ == 0 else GREY
-            cell.fill.solid()
-            cell.fill.fore_color.rgb = NAVY if r_ == 0 else (LIGHT if r_ % 2 else WHITE)
-    text(s, MARGIN, Inches(5.0), Inches(8.4), Inches(2.0), [
-        ("Assumptions & how to read it", dict(size=13, bold=True, color=NAVY)),
-        ("**Price**: every week at today's regular price (13-week median of non-promotion weeks) – no promotions "
-         "are planned yet. Agreed promotions should be added on top using the uplifts in ③.", dict(bullet=True)),
-        ("**Point forecast** = typical week (submitted CSV, best MAPE). **Volume view** = point ÷ (1 + backtest "
-         "bias): expected total incl. spikes – use it for order quantities and safety stock.", dict(bullet=True)),
-        ("Group 1 is ~25% below last year because the same weeks last year had ~5 price-cut weeks; groups 2 & 3 above "
-         "last year on their growth trend.", dict(bullet=True)),
-    ], size=11.5, spacing=3)
-    text(s, Inches(9.05), Inches(5.0), Inches(3.8), Inches(2.0), [
-        ("⚠ Group 5: confirm status first", dict(size=13, bold=True, color=WHITE)),
-        ("The last 4 weeks run at ~35% of the prior level and the price is back at €19. The forecast "
-         "assumes the old low level (~20–55 units/week). If the premium variant continues, demand is "
-         "10–15× higher – a supplier question, not a statistics one. Ignore its volume view: the "
-         "backtest bias (−90%) comes from the premium phase.", dict(size=11, color=WHITE)),
-    ], fill=ORANGE, inset=0.12)
+    tb.columns[0].width = Inches(0.8); tb.columns[1].width = Inches(0.7); tb.columns[2].width = Inches(0.7)
+    tb.columns[3].width = Inches(1.6)
+    style_table(tb, rows, 4, size=9.5, right=(1, 2))
+    for c_ in range(4):
+        for par in tb.cell(rows - 1, c_).text_frame.paragraphs:
+            for run in par.runs:
+                run.font.bold = True
+    if len(sc):
+        picture(s, FIG / "12_scenarios.png", MARGIN, Inches(4.55), Inches(5.3), Inches(1.85))
+        tot = sc.groupby("Series")[["low", "central", "high"]].sum()
+        sc_txt = "; ".join(f"{k}: low {v['low']:,.0f} · central {v['central']:,.0f} · high {v['high']:,.0f}"
+                           for k, v in tot.iterrows())
+    else:
+        sc_txt = "no series with a level shift"
+    g2 = [x for x in order if x.endswith(" 2")]
+    text(s, Inches(5.95), Inches(4.5), Inches(2.95), Inches(2.5), [
+        ("Assumptions", dict(size=12.5, bold=True, color=NAVY)),
+        ("Every week at today's regular price; no promotions planned – add agreed ones with the scenario "
+         "builder in ⑤.", dict(size=10, bullet=True)),
+        ("**This is a sales forecast.** Order quantities also need stock on hand, open orders and supplier "
+         "lead times, which are not in the data.", dict(size=10, bullet=True)),
+    ], spacing=3)
+    text(s, Inches(9.05), Inches(1.35) + Inches(0.27) * rows + Inches(0.12), Inches(3.8),
+         H - Inches(0.55) - (Inches(1.35) + Inches(0.27) * rows + Inches(0.12)), [
+        ("⚠ Group 5 scenarios (13 weeks)", dict(size=12, bold=True, color=WHITE)),
+        (sc_txt + ". Low = level before the December shift; high = winter level continues; central = official "
+         "method. The last weeks point to a phase-out – confirm with the category manager.",
+         dict(size=9.5, color=WHITE)),
+        ("⚠ Group 2", dict(size=12, bold=True, color=WHITE)),
+        ("Forecast is ~45% below last spring × the +72% growth, and well below the last 13 weeks – "
+         "treat as a floor.", dict(size=9.5, color=WHITE)),
+    ], fill=ORANGE, inset=0.1, spacing=3)
 
     REPORT.mkdir(exist_ok=True)
     path = REPORT / "HafenHome_demand_planning.pptx"

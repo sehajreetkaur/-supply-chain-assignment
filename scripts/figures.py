@@ -16,7 +16,7 @@ import numpy as np  # noqa: E402
 import pandas as pd  # noqa: E402
 
 from hhdp import HORIZON, data as D, promo as P  # noqa: E402
-from hhdp.models import METHODS  # noqa: E402
+from hhdp.models import METHODS, SHORT  # noqa: E402
 
 C_UNITS, C_PROMO, C_PRICE, C_FCST, C_OTHER, C_BAD, C_EVENT = (
     "#2F6690", "#E07A1F", "#5B5B5B", "#3A7D44", "#9DB4C0", "#B23A48", "#C9A227")
@@ -71,7 +71,7 @@ def fig_data_overview(ds, out):
     for (i, j) in zip(*np.where(act.values == 0)):
         ax.add_patch(plt.Rectangle((j - .5, i - .5), 1, 1, color="#eee", lw=0))
     yi, xi = np.where(pm.values == 1)
-    ax.scatter(xi, yi, marker="x", color=C_BAD, s=40, lw=2, label="price missing (interpolated)")
+    ax.scatter(xi, yi, marker="x", color=C_BAD, s=40, lw=2, label="price missing (last known price used)")
     yi, xi = np.where(ol.values == 1)
     ax.scatter(xi, yi, marker="o", facecolor="none", edgecolor=C_PROMO, s=36, lw=1.5,
                label="unusual week (robust z > 3.5)")
@@ -280,19 +280,19 @@ def fig_margin(wk, out, products=None):
 # --------------------------------------------------------------------------- forecasting
 def fig_accuracy(ds, met, sel, out):
     mat = met.pivot(index="Series", columns="method", values="MAPE")[list(METHODS)].reindex(ds.series)
-    fig, ax = plt.subplots(figsize=(7.4, 4.8))
+    fig, ax = plt.subplots(figsize=(0.82 * len(mat.columns) + 1.6, 4.9))
     z = np.minimum(mat.values, 1.2)
     ax.imshow(z, cmap="RdYlGn_r", vmin=0.35, vmax=1.0, aspect="auto")
     best = sel.set_index("Series")["best_method"]
     for i, s in enumerate(mat.index):
         for j, m in enumerate(mat.columns):
             v = mat.iloc[i, j]
-            ax.text(j, i, f"{v:.0%}" if v < 10 else ">999%", ha="center", va="center", fontsize=10,
+            ax.text(j, i, f"{v:.0%}" if v < 10 else ">999%", ha="center", va="center", fontsize=9,
                     fontweight="bold" if best.get(s) == m else "normal")
             if best.get(s) == m:
                 ax.add_patch(plt.Rectangle((j - .48, i - .46), .96, .92, fill=False, lw=2.2, ec="black"))
-    ax.set_xticks(range(len(mat.columns)), [METHODS[m].split(" (")[0].replace("Simple exponential smoothing", "SES")
-                                            for m in mat.columns], rotation=20, ha="right")
+    ax.set_xticks(range(len(mat.columns)), [SHORT[m] for m in mat.columns], rotation=35, ha="right",
+                  fontsize=10)
     ax.set_yticks(range(len(mat.index)), mat.index)
     ax.set_title("Backtest MAPE (13-week horizon) · box = chosen")
     for s in ax.spines.values():
@@ -302,16 +302,16 @@ def fig_accuracy(ds, met, sel, out):
 
 def fig_bias(met, sel, out):
     t = met.groupby("method")[["MAPE", "Bias"]].mean().reindex(list(METHODS))
-    t = t.drop(index="naive")  # naive's MAPE is off the scale for the launch series
-    fig, ax = plt.subplots(figsize=(5.4, 3.6))
+    t = t.drop(index=["naive", "recent_mean"])  # off the scale for the launch series
+    fig, ax = plt.subplots(figsize=(5.4, 0.3 * len(t) + 1.2))
     y = np.arange(len(t))
     ax.barh(y, t["Bias"] * 100, color=np.where(t["Bias"] > 0, C_PROMO, C_UNITS))
     for i, (m, r) in enumerate(t.iterrows()):
         ax.text(r["Bias"] * 100 - 1, i, f"{r['Bias']:+.0%}", ha="right", va="center", fontsize=10)
     ax.axvline(0, color="#333", lw=1)
-    ax.set_yticks(y, [METHODS[m] for m in t.index])
+    ax.set_yticks(y, [SHORT[m] for m in t.index])
     ax.invert_yaxis()
-    ax.set_xlim(-60, 10)
+    ax.set_xlim(min(-60, t["Bias"].min() * 100 - 12), max(10, t["Bias"].max() * 100 + 12))
     ax.set_xlabel("← too low · bias, % of actual units · too high →")
     ax.set_title("All methods forecast below total volume")
     _save(fig, out, "10_bias.png")
@@ -328,7 +328,7 @@ def fig_forecast(ds, fc, out):
         ax.plot(f["Week"], f["forecast"], color=C_FCST, lw=2.2)
         ax.axvspan(f["Week"].iloc[0] - pd.Timedelta(days=3), f["Week"].iloc[-1] + pd.Timedelta(days=3),
                    color=C_FCST, alpha=.07, lw=0)
-        ax.set_title(f"{s} · {METHODS[f['method'].iloc[0]].split(' (')[0]}", fontsize=10.5)
+        ax.set_title(f"{s} · {SHORT[f['method'].iloc[0]]}", fontsize=10.5)
         ax.tick_params(labelsize=8.5)
         ax.yaxis.set_major_formatter(matplotlib.ticker.FuncFormatter(lambda v, _: f"{v:,.0f}"))
         ax.xaxis.set_major_locator(mdates.MonthLocator(bymonth=[4, 10]))
@@ -342,7 +342,31 @@ def fig_forecast(ds, fc, out):
     _save(fig, out, "11_forecast.png")
 
 
-def make_figures(ds, R, fc, out: Path):
+def fig_scenarios(ds, sc, out):
+    """History + low / central / high scenarios for series with a level shift."""
+    if sc is None or sc.empty:
+        return
+    ss = list(dict.fromkeys(sc["Series"]))
+    fig, axes = plt.subplots(1, len(ss), figsize=(6.2 * len(ss), 3.6), sharey=True)
+    for ax, s in zip(np.atleast_1d(axes), ss):
+        g = ds.get(s)
+        g = g[g["active"] == 1].tail(40)
+        x = sc[sc["Series"] == s]
+        ax.bar(g.index, g["Sales_units"], width=6, color=C_UNITS, label="actual")
+        ax.fill_between(x["Week"], x["low"], x["high"], color=C_OTHER, alpha=.35, lw=0, label="low – high")
+        ax.plot(x["Week"], x["high"], color=C_PROMO, lw=1.6, ls="--", label=f"high: {x['high_basis'].iloc[0]}")
+        ax.plot(x["Week"], x["low"], color=C_UNITS, lw=1.6, ls="--", label=f"low: {x['low_basis'].iloc[0]}")
+        ax.plot(x["Week"], x["central"], color=C_FCST, lw=2.4, label="central = official forecast")
+        ax.set_title(f"{s}: 13 weeks low {x['low'].sum():,.0f} · central {x['central'].sum():,.0f} · "
+                     f"high {x['high'].sum():,.0f}", fontsize=11)
+        ax.xaxis.set_major_locator(mdates.MonthLocator(bymonth=[1, 4, 7, 10]))
+        ax.xaxis.set_major_formatter(mdates.DateFormatter("%b %y"))
+    np.atleast_1d(axes)[0].set_ylabel("units / week")
+    np.atleast_1d(axes)[0].legend(fontsize=8.5, loc="upper left")
+    _save(fig, out, "12_scenarios.png")
+
+
+def make_figures(ds, R, fc, out: Path, sc=None):
     out = Path(out)
     out.mkdir(parents=True, exist_ok=True)
     fig_data_overview(ds, out)
@@ -356,3 +380,4 @@ def make_figures(ds, R, fc, out: Path):
     fig_accuracy(ds, R.metrics, R.selection, out)
     fig_bias(R.metrics, R.selection, out)
     fig_forecast(ds, fc, out)
+    fig_scenarios(ds, sc, out)

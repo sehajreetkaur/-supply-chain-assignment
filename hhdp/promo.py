@@ -11,6 +11,12 @@ baseline units   Units we would have sold at the reference price in that week. T
                                week falls in one of those windows (we sell more before the holidays
                                anyway - that part of the lift is not caused by the price cut)
                    * model   - log-log regression with season and event terms, price set to ref
+                 Alternative baselines for a robustness check (`baseline_comparison`):
+                   * plain    - the same local median without the holiday adjustment
+                   * holiday  - holiday-matched: median of regular-price weeks of the same kind
+                                (Black Friday / pre-Christmas / normal) within +-13 weeks, else the
+                                same window in the other year
+                   * model    - the price regression above
 break-even uplift  Extra units needed to keep revenue (or gross profit) unchanged:
                    revenue: ref/p - 1      profit: (ref - c)/(p - c) - 1, c = unit cost
 """
@@ -43,11 +49,33 @@ def annotate(ds: Dataset, depth: float = 0.15) -> pd.DataFrame:
         normal = (g["promo"] == 0) & (g["bf"] == 0) & (g["xmas"] == 0) & (g["outlier"] == 0)
         y = g["Sales_units"].where(normal)
         g["baseline_local"] = y.rolling(13, center=True, min_periods=3).median().ffill().bfill()
+        g["baseline_plain"] = g["baseline_local"]
+        g["baseline_holiday"] = _holiday_matched(g)
         out.append(g.reset_index())
     wk = pd.concat(out, ignore_index=True)
     wk = _add_model_baseline(wk)
     wk["baseline_local"] = wk["baseline_local"] * wk["event_mult"]
+    wk["baseline_holiday"] = wk["baseline_holiday"].fillna(wk["baseline_local"])
     return wk
+
+
+def _holiday_matched(g: pd.DataFrame, window: int = 13) -> np.ndarray:
+    """Median of regular-price weeks of the same kind (Black Friday / pre-Christmas / normal)
+    within +-`window` weeks; for holiday weeks without such neighbours, the same window in any
+    year. NaN when nothing comparable exists (filled with the current baseline later)."""
+    kind = np.select([g["bf"] == 1, g["xmas"] == 1], ["bf", "xmas"], "none")
+    regular = ((g["promo"] == 0) & (g["outlier"] == 0) & g["Sales_units"].notna()).values
+    y = g["Sales_units"].values
+    pos = np.arange(len(g))
+    out = np.full(len(g), np.nan)
+    for i in range(len(g)):
+        same = regular & (kind == kind[i]) & (pos != i)
+        near = same & (np.abs(pos - i) <= window)
+        if near.sum() >= 2:
+            out[i] = np.median(y[near])
+        elif kind[i] != "none" and same.sum() >= 1:
+            out[i] = np.median(y[same])
+    return out
 
 
 def _add_model_baseline(wk: pd.DataFrame) -> pd.DataFrame:
@@ -164,3 +192,87 @@ def discount_curve(wk: pd.DataFrame, product: str, margin: float = 0.40) -> pd.D
     be_prof = np.where(p > c, (1 - c) / np.maximum(p - c, 1e-9) - 1, np.nan)
     return pd.DataFrame(dict(discount=d, uplift=uplift, breakeven_rev=be_rev, breakeven_profit=be_prof,
                              rev_index=p * (1 + uplift), profit_index=(p - c) * (1 + uplift) / (1 - c)))
+
+
+# =========================================================================== robustness checks
+BASELINES = {
+    "baseline_local": "Local median × holiday lift (current)",
+    "baseline_plain": "Local median (no holiday adjustment)",
+    "baseline_holiday": "Holiday-matched weeks",
+    "baseline_model": "Price regression",
+}
+
+
+def baseline_comparison(wk: pd.DataFrame, margin: float = 0.5) -> pd.DataFrame:
+    """Promotion verdict per series under each baseline, and whether the conclusion agrees."""
+    rows = []
+    for b, label in BASELINES.items():
+        ev = promo_events(wk, margin=margin, baseline=b)
+        ev = ev[np.isfinite(ev["baseline"]) & ev["Sales_units"].notna()]
+        for s, g in ev.groupby("Series"):
+            rows.append(dict(
+                Series=s, Product=str(g["Product"].iloc[0]), baseline=label, promo_weeks=len(g),
+                median_uplift=g["uplift"].median(), share_pays_revenue=g["pays_revenue"].mean(),
+                share_pays_profit=g["pays_profit"].mean(), rev_gain_total=g["rev_gain"].sum(),
+                profit_gain_total=g["profit_gain"].sum(),
+                verdict_revenue="gains" if g["rev_gain"].sum() > 0 else "loses",
+                verdict_profit="gains" if g["profit_gain"].sum() > 0 else "loses"))
+    out = pd.DataFrame(rows)
+    if out.empty:
+        return out
+    agree = out.groupby("Series").agg(rev_n=("verdict_revenue", "nunique"),
+                                      prof_n=("verdict_profit", "nunique"))
+    out["same_conclusion"] = out["Series"].map((agree["rev_n"] == 1) & (agree["prof_n"] == 1))
+    return out
+
+
+def margin_sensitivity(wk: pd.DataFrame, margins=(0.3, 0.4, 0.5, 0.6),
+                       baseline: str = "baseline_local") -> pd.DataFrame:
+    """Do price cuts pay in gross profit at each margin? Per series and per product group."""
+    rows = []
+    for m in margins:
+        ev = promo_events(wk, margin=m, baseline=baseline)
+        ev = ev[ev["Sales_units"].notna()]
+        groups = [(s, g) for s, g in ev.groupby("Series")]
+        groups += [(f"Group {p}", g) for p, g in ev.groupby("Product")]
+        for name, g in groups:
+            rows.append(dict(level="series" if not name.startswith("Group") else "group", name=name,
+                             Product=str(g["Product"].iloc[0]), margin=m, promo_weeks=len(g),
+                             share_pays_profit=g["pays_profit"].mean(),
+                             profit_gain_total=g["profit_gain"].sum(),
+                             pays_overall=bool(g["profit_gain"].sum() > 0)))
+    return pd.DataFrame(rows)
+
+
+def max_breakeven_discount(elasticity: float, margin: float, step: float = 0.001) -> float:
+    """Largest discount at which gross profit is not below the regular-price profit, for a
+    constant-elasticity demand curve. Profit index = (1-d-c)/(1-c) * (1-d)^e, c = 1 - margin."""
+    c = 1 - margin
+    best = 0.0
+    for d in np.arange(step, margin, step):
+        if (1 - d - c) / (1 - c) * (1 - d) ** elasticity >= 1:
+            best = d
+    return float(best)
+
+
+def discount_advice(wk: pd.DataFrame, el: pd.DataFrame, margins=(0.3, 0.4, 0.5, 0.6),
+                    bands=(0.15, 0.25, 0.35, 0.45, 1.0)) -> pd.DataFrame:
+    """Maximum discount that still breaks even on profit, per margin, for every group with a
+    significantly negative elasticity: (a) from the elasticity, (b) from the observed promotion
+    weeks (deepest discount band where at least half of the weeks paid in profit)."""
+    rows = []
+    groups = el[el["ci_high"] < 0]
+    for _, r in groups.iterrows():
+        p = str(r["Product"])
+        for m in margins:
+            ev = promo_events(wk[wk["Product"].astype(str) == p], margin=m)
+            ev = ev[ev["Sales_units"].notna()]
+            ev["band"] = pd.cut(ev["discount"], list(bands), include_lowest=True)
+            share = ev.groupby("band", observed=False)["pays_profit"].mean()
+            ok = [b for b, v in share.items() if np.isfinite(v) and v >= 0.5]
+            obs = f"up to {ok[-1].right:.0%}" if ok else "none"
+            obs = obs.replace("up to 100%", "any depth")
+            rows.append(dict(Product=p, elasticity=float(r["elasticity"]), margin=m,
+                             max_discount_elasticity=max_breakeven_discount(float(r["elasticity"]), m),
+                             max_discount_observed=obs))
+    return pd.DataFrame(rows)
