@@ -22,7 +22,7 @@ ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / "suite"
 STLITE = "1.12.1"   # pinned: Pyodide 314 / Python 3.14 / pandas 3 / Streamlit 1.65 fork
 
-REQUIREMENTS = ["plotly", "statsmodels"]
+REQUIREMENTS = ["plotly", "statsmodels", "xlrd", "openpyxl"]
 
 TEMPLATE = """<!doctype html>
 <html lang="en">
@@ -80,6 +80,9 @@ def main() -> None:
         files[f"hhdp/{f.name}"] = f.read_text()
     files["data/sales_price_long.csv"] = (ROOT / "data" / "sales_price_long.csv").read_text()
     files["data/precomputed_backtest.csv"] = bt.read_text()
+    val = ROOT / "output" / "validation_holdout.csv"
+    if val.exists():
+        files["data/precomputed_validation.csv"] = val.read_text()
 
     payload = json.dumps(files).replace("</", "<\\/")   # keep </script> out of the JSON block
     html = (TEMPLATE.replace("__V__", STLITE).replace("__REQ__", json.dumps(REQUIREMENTS))

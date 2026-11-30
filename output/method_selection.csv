@@ -1,11 +1,11 @@
-Series,best_method,MAPE,Bias,MAE,n,MAPE_pooled,method_name
-North 1,combo,0.48142851768721157,-0.09862324117095816,399.974091091669,143,0.4736178029819997,Combination (seasonal x price)
-North 2,price,0.46937664128597045,-0.5057558056124539,440.77139370892473,143,0.45338685662644274,Price model (ARIMAX)
-North 3,combo,0.4979359082061695,-0.3559474747517643,528.883030565929,143,0.48793906131461906,Combination (seasonal x price)
-North 4,price,0.4730955647368846,-0.284974776459985,359.28999728066265,143,0.4773244066422362,Price model (ARIMAX)
-North 5,seasonal,0.8057565029817427,-0.9405143127202605,210.84034353573554,117,0.7363374099692077,Seasonal (year-over-year)
-South 1,combo,0.4658070882767878,-0.1319605378481569,481.68960783608986,143,0.4736178029819997,Combination (seasonal x price)
-South 2,price,0.4373970719669151,-0.49467930493161427,533.3996528143476,143,0.45338685662644274,Price model (ARIMAX)
-South 3,combo,0.47794221442306867,-0.43933155554091136,730.6529056698257,143,0.48793906131461906,Combination (seasonal x price)
-South 4,price,0.48155324854758785,-0.3249224295906158,509.7138559476035,143,0.4773244066422362,Price model (ARIMAX)
-South 5,seasonal,0.6669183169566728,-0.9037984566171601,204.9658288553951,117,0.7363374099692077,Seasonal (year-over-year)
+Series,best_method,MAPE,Bias,MAE,n,Fallback_share,Fallback_note,MAPE_pooled,series_best_method,series_best_MAPE,method_name,series_best_name,same_choice
+North 1,combo_clean,0.38202507462402374,-0.26451687117446987,392.0154038180886,143,0.6363636363636364,Seasonal → SES (under 65 weeks of history),0.38406553846721847,combo_clean,0.38202507462402374,"Combination, promotions removed","Combination, promotions removed",True
+North 2,price_neg,0.46128570419833836,-0.5413730928464286,447.03441746859653,143,1.0,price term dropped (coefficient was positive),0.44829530293065967,price_neg,0.46128570419833836,Price model (price effect ≤ 0),Price model (price effect ≤ 0),True
+North 3,seasonal_clean,0.40746079432956284,-0.5092185508566467,541.2837979533467,143,0.6363636363636364,Seasonal → SES (under 65 weeks of history),0.4081950313606926,seasonal_clean,0.40746079432956284,"Seasonal, promotions removed","Seasonal, promotions removed",True
+North 4,price_neg,0.467263938405786,-0.30393664079673977,358.6830663327241,143,0.8181818181818182,price term dropped (coefficient was positive),0.46950738759242816,price_neg,0.467263938405786,Price model (price effect ≤ 0),Price model (price effect ≤ 0),True
+North 5,combo3,0.7603301398398881,-0.9355814005114484,209.07199507104156,117,1.0,Seasonal → SES (under 65 weeks of history); price term dropped (coefficient was positive),0.7040769063829354,combo3,0.7603301398398881,"Median of 3 (seasonal clean, price, SES clean)","Median of 3 (seasonal clean, price, SES clean)",True
+South 1,combo_clean,0.3861060023104132,-0.3021919464732523,492.0426347556693,143,0.6363636363636364,Seasonal → SES (under 65 weeks of history),0.38406553846721847,combo_clean,0.3861060023104132,"Combination, promotions removed","Combination, promotions removed",True
+South 2,price_neg,0.4353049016629809,-0.523507997566059,539.7427478763483,143,1.0,price term dropped (coefficient was positive),0.44829530293065967,price_neg,0.4353049016629809,Price model (price effect ≤ 0),Price model (price effect ≤ 0),True
+South 3,seasonal_clean,0.40892926839182236,-0.4741030298377149,697.6662027364266,143,0.6363636363636364,Seasonal → SES (under 65 weeks of history),0.4081950313606926,seasonal_clean,0.40892926839182236,"Seasonal, promotions removed","Seasonal, promotions removed",True
+South 4,price_neg,0.47175083677907037,-0.33909262533709716,502.5135548278049,143,0.8181818181818182,price term dropped (coefficient was positive),0.46950738759242816,price_neg,0.47175083677907037,Price model (price effect ≤ 0),Price model (price effect ≤ 0),True
+South 5,combo3,0.6478236729259828,-0.8957794949914197,202.56417944537552,117,1.0,Seasonal → SES (under 65 weeks of history); price term dropped (coefficient was positive),0.7040769063829354,combo3,0.6478236729259828,"Median of 3 (seasonal clean, price, SES clean)","Median of 3 (seasonal clean, price, SES clean)",True

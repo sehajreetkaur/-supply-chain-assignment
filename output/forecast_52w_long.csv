@@ -1,521 +1,521 @@
-Series,Region,Product,Week,Forecast_units,Assumed_price_eur,Method
-North 1,North,1,2022-04-11,700,32.44536945812808,Combination (seasonal x price)
-North 1,North,1,2022-04-18,655,32.44536945812808,Combination (seasonal x price)
-North 1,North,1,2022-04-25,494,32.44536945812808,Combination (seasonal x price)
-North 1,North,1,2022-05-02,406,32.44536945812808,Combination (seasonal x price)
-North 1,North,1,2022-05-09,657,32.44536945812808,Combination (seasonal x price)
-North 1,North,1,2022-05-16,457,32.44536945812808,Combination (seasonal x price)
-North 1,North,1,2022-05-23,445,32.44536945812808,Combination (seasonal x price)
-North 1,North,1,2022-05-30,456,32.44536945812808,Combination (seasonal x price)
-North 1,North,1,2022-06-06,456,32.44536945812808,Combination (seasonal x price)
-North 1,North,1,2022-06-13,456,32.44536945812808,Combination (seasonal x price)
-North 1,North,1,2022-06-20,456,32.44536945812808,Combination (seasonal x price)
-North 1,North,1,2022-06-27,550,32.44536945812808,Combination (seasonal x price)
-North 1,North,1,2022-07-04,550,32.44536945812808,Combination (seasonal x price)
-North 1,North,1,2022-07-11,583,32.44536945812808,Combination (seasonal x price)
-North 1,North,1,2022-07-18,833,32.44536945812808,Combination (seasonal x price)
-North 1,North,1,2022-07-25,583,32.44536945812808,Combination (seasonal x price)
-North 1,North,1,2022-08-01,653,32.44536945812808,Combination (seasonal x price)
-North 1,North,1,2022-08-08,653,32.44536945812808,Combination (seasonal x price)
-North 1,North,1,2022-08-15,583,32.44536945812808,Combination (seasonal x price)
-North 1,North,1,2022-08-22,583,32.44536945812808,Combination (seasonal x price)
-North 1,North,1,2022-08-29,583,32.44536945812808,Combination (seasonal x price)
-North 1,North,1,2022-09-05,538,32.44536945812808,Combination (seasonal x price)
-North 1,North,1,2022-09-12,583,32.44536945812808,Combination (seasonal x price)
-North 1,North,1,2022-09-19,660,32.44536945812808,Combination (seasonal x price)
-North 1,North,1,2022-09-26,498,32.44536945812808,Combination (seasonal x price)
-North 1,North,1,2022-10-03,498,32.44536945812808,Combination (seasonal x price)
-North 1,North,1,2022-10-10,660,32.44536945812808,Combination (seasonal x price)
-North 1,North,1,2022-10-17,649,32.44536945812808,Combination (seasonal x price)
-North 1,North,1,2022-10-24,524,32.44536945812808,Combination (seasonal x price)
-North 1,North,1,2022-10-31,524,32.44536945812808,Combination (seasonal x price)
-North 1,North,1,2022-11-07,524,32.44536945812808,Combination (seasonal x price)
-North 1,North,1,2022-11-14,524,32.44536945812808,Combination (seasonal x price)
-North 1,North,1,2022-11-21,624,32.44536945812808,Combination (seasonal x price)
-North 1,North,1,2022-11-28,810,32.44536945812808,Combination (seasonal x price)
-North 1,North,1,2022-12-05,840,32.44536945812808,Combination (seasonal x price)
-North 1,North,1,2022-12-12,985,32.44536945812808,Combination (seasonal x price)
-North 1,North,1,2022-12-19,840,32.44536945812808,Combination (seasonal x price)
-North 1,North,1,2022-12-26,540,32.44536945812808,Combination (seasonal x price)
-North 1,North,1,2023-01-02,540,32.44536945812808,Combination (seasonal x price)
-North 1,North,1,2023-01-09,497,32.44536945812808,Combination (seasonal x price)
-North 1,North,1,2023-01-16,497,32.44536945812808,Combination (seasonal x price)
-North 1,North,1,2023-01-23,539,32.44536945812808,Combination (seasonal x price)
-North 1,North,1,2023-01-30,539,32.44536945812808,Combination (seasonal x price)
-North 1,North,1,2023-02-06,530,32.44536945812808,Combination (seasonal x price)
-North 1,North,1,2023-02-13,530,32.44536945812808,Combination (seasonal x price)
-North 1,North,1,2023-02-20,530,32.44536945812808,Combination (seasonal x price)
-North 1,North,1,2023-02-27,530,32.44536945812808,Combination (seasonal x price)
-North 1,North,1,2023-03-06,530,32.44536945812808,Combination (seasonal x price)
-North 1,North,1,2023-03-13,548,32.44536945812808,Combination (seasonal x price)
-North 1,North,1,2023-03-20,548,32.44536945812808,Combination (seasonal x price)
-North 1,North,1,2023-03-27,505,32.44536945812808,Combination (seasonal x price)
-North 1,North,1,2023-04-03,458,32.44536945812808,Combination (seasonal x price)
-South 1,South,1,2022-04-11,838,30.92441489361702,Combination (seasonal x price)
-South 1,South,1,2022-04-18,775,30.92441489361702,Combination (seasonal x price)
-South 1,South,1,2022-04-25,601,30.92441489361702,Combination (seasonal x price)
-South 1,South,1,2022-05-02,501,30.92441489361702,Combination (seasonal x price)
-South 1,South,1,2022-05-09,777,30.92441489361702,Combination (seasonal x price)
-South 1,South,1,2022-05-16,558,30.92441489361702,Combination (seasonal x price)
-South 1,South,1,2022-05-23,554,30.92441489361702,Combination (seasonal x price)
-South 1,South,1,2022-05-30,558,30.92441489361702,Combination (seasonal x price)
-South 1,South,1,2022-06-06,558,30.92441489361702,Combination (seasonal x price)
-South 1,South,1,2022-06-13,558,30.92441489361702,Combination (seasonal x price)
-South 1,South,1,2022-06-20,584,30.92441489361702,Combination (seasonal x price)
-South 1,South,1,2022-06-27,696,30.92441489361702,Combination (seasonal x price)
-South 1,South,1,2022-07-04,696,30.92441489361702,Combination (seasonal x price)
-South 1,South,1,2022-07-11,726,30.92441489361702,Combination (seasonal x price)
-South 1,South,1,2022-07-18,1075,30.92441489361702,Combination (seasonal x price)
-South 1,South,1,2022-07-25,726,30.92441489361702,Combination (seasonal x price)
-South 1,South,1,2022-08-01,840,30.92441489361702,Combination (seasonal x price)
-South 1,South,1,2022-08-08,840,30.92441489361702,Combination (seasonal x price)
-South 1,South,1,2022-08-15,746,30.92441489361702,Combination (seasonal x price)
-South 1,South,1,2022-08-22,746,30.92441489361702,Combination (seasonal x price)
-South 1,South,1,2022-08-29,746,30.92441489361702,Combination (seasonal x price)
-South 1,South,1,2022-09-05,714,30.92441489361702,Combination (seasonal x price)
-South 1,South,1,2022-09-12,746,30.92441489361702,Combination (seasonal x price)
-South 1,South,1,2022-09-19,817,30.92441489361702,Combination (seasonal x price)
-South 1,South,1,2022-09-26,609,30.92441489361702,Combination (seasonal x price)
-South 1,South,1,2022-10-03,633,30.92441489361702,Combination (seasonal x price)
-South 1,South,1,2022-10-10,817,30.92441489361702,Combination (seasonal x price)
-South 1,South,1,2022-10-17,807,30.92441489361702,Combination (seasonal x price)
-South 1,South,1,2022-10-24,656,30.92441489361702,Combination (seasonal x price)
-South 1,South,1,2022-10-31,807,30.92441489361702,Combination (seasonal x price)
-South 1,South,1,2022-11-07,807,30.92441489361702,Combination (seasonal x price)
-South 1,South,1,2022-11-14,807,30.92441489361702,Combination (seasonal x price)
-South 1,South,1,2022-11-21,989,30.92441489361702,Combination (seasonal x price)
-South 1,South,1,2022-11-28,1019,30.92441489361702,Combination (seasonal x price)
-South 1,South,1,2022-12-05,1070,30.92441489361702,Combination (seasonal x price)
-South 1,South,1,2022-12-12,1247,30.92441489361702,Combination (seasonal x price)
-South 1,South,1,2022-12-19,1070,30.92441489361702,Combination (seasonal x price)
-South 1,South,1,2022-12-26,698,30.92441489361702,Combination (seasonal x price)
-South 1,South,1,2023-01-02,698,30.92441489361702,Combination (seasonal x price)
-South 1,South,1,2023-01-09,619,30.92441489361702,Combination (seasonal x price)
-South 1,South,1,2023-01-16,619,30.92441489361702,Combination (seasonal x price)
-South 1,South,1,2023-01-23,703,30.92441489361702,Combination (seasonal x price)
-South 1,South,1,2023-01-30,703,30.92441489361702,Combination (seasonal x price)
-South 1,South,1,2023-02-06,678,30.92441489361702,Combination (seasonal x price)
-South 1,South,1,2023-02-13,678,30.92441489361702,Combination (seasonal x price)
-South 1,South,1,2023-02-20,678,30.92441489361702,Combination (seasonal x price)
-South 1,South,1,2023-02-27,678,30.92441489361702,Combination (seasonal x price)
-South 1,South,1,2023-03-06,678,30.92441489361702,Combination (seasonal x price)
-South 1,South,1,2023-03-13,713,30.92441489361702,Combination (seasonal x price)
-South 1,South,1,2023-03-20,713,30.92441489361702,Combination (seasonal x price)
-South 1,South,1,2023-03-27,659,30.92441489361702,Combination (seasonal x price)
-South 1,South,1,2023-04-03,600,30.92441489361702,Combination (seasonal x price)
-North 2,North,2,2022-04-11,447,29.05,Price model (ARIMAX)
-North 2,North,2,2022-04-18,462,29.05,Price model (ARIMAX)
-North 2,North,2,2022-04-25,467,29.05,Price model (ARIMAX)
-North 2,North,2,2022-05-02,468,29.05,Price model (ARIMAX)
-North 2,North,2,2022-05-09,468,29.05,Price model (ARIMAX)
-North 2,North,2,2022-05-16,468,29.05,Price model (ARIMAX)
-North 2,North,2,2022-05-23,468,29.05,Price model (ARIMAX)
-North 2,North,2,2022-05-30,468,29.05,Price model (ARIMAX)
-North 2,North,2,2022-06-06,469,29.05,Price model (ARIMAX)
-North 2,North,2,2022-06-13,469,29.05,Price model (ARIMAX)
-North 2,North,2,2022-06-20,469,29.05,Price model (ARIMAX)
-North 2,North,2,2022-06-27,469,29.05,Price model (ARIMAX)
-North 2,North,2,2022-07-04,469,29.05,Price model (ARIMAX)
-North 2,North,2,2022-07-11,469,29.05,Price model (ARIMAX)
-North 2,North,2,2022-07-18,469,29.05,Price model (ARIMAX)
-North 2,North,2,2022-07-25,469,29.05,Price model (ARIMAX)
-North 2,North,2,2022-08-01,469,29.05,Price model (ARIMAX)
-North 2,North,2,2022-08-08,469,29.05,Price model (ARIMAX)
-North 2,North,2,2022-08-15,469,29.05,Price model (ARIMAX)
-North 2,North,2,2022-08-22,469,29.05,Price model (ARIMAX)
-North 2,North,2,2022-08-29,469,29.05,Price model (ARIMAX)
-North 2,North,2,2022-09-05,469,29.05,Price model (ARIMAX)
-North 2,North,2,2022-09-12,469,29.05,Price model (ARIMAX)
-North 2,North,2,2022-09-19,469,29.05,Price model (ARIMAX)
-North 2,North,2,2022-09-26,469,29.05,Price model (ARIMAX)
-North 2,North,2,2022-10-03,469,29.05,Price model (ARIMAX)
-North 2,North,2,2022-10-10,469,29.05,Price model (ARIMAX)
-North 2,North,2,2022-10-17,469,29.05,Price model (ARIMAX)
-North 2,North,2,2022-10-24,469,29.05,Price model (ARIMAX)
-North 2,North,2,2022-10-31,469,29.05,Price model (ARIMAX)
-North 2,North,2,2022-11-07,469,29.05,Price model (ARIMAX)
-North 2,North,2,2022-11-14,469,29.05,Price model (ARIMAX)
-North 2,North,2,2022-11-21,1464,29.05,Price model (ARIMAX)
-North 2,North,2,2022-11-28,1464,29.05,Price model (ARIMAX)
-North 2,North,2,2022-12-05,686,29.05,Price model (ARIMAX)
-North 2,North,2,2022-12-12,686,29.05,Price model (ARIMAX)
-North 2,North,2,2022-12-19,686,29.05,Price model (ARIMAX)
-North 2,North,2,2022-12-26,469,29.05,Price model (ARIMAX)
-North 2,North,2,2023-01-02,469,29.05,Price model (ARIMAX)
-North 2,North,2,2023-01-09,469,29.05,Price model (ARIMAX)
-North 2,North,2,2023-01-16,469,29.05,Price model (ARIMAX)
-North 2,North,2,2023-01-23,469,29.05,Price model (ARIMAX)
-North 2,North,2,2023-01-30,469,29.05,Price model (ARIMAX)
-North 2,North,2,2023-02-06,469,29.05,Price model (ARIMAX)
-North 2,North,2,2023-02-13,469,29.05,Price model (ARIMAX)
-North 2,North,2,2023-02-20,469,29.05,Price model (ARIMAX)
-North 2,North,2,2023-02-27,469,29.05,Price model (ARIMAX)
-North 2,North,2,2023-03-06,469,29.05,Price model (ARIMAX)
-North 2,North,2,2023-03-13,469,29.05,Price model (ARIMAX)
-North 2,North,2,2023-03-20,469,29.05,Price model (ARIMAX)
-North 2,North,2,2023-03-27,469,29.05,Price model (ARIMAX)
-North 2,North,2,2023-04-03,469,29.05,Price model (ARIMAX)
-South 2,South,2,2022-04-11,565,26.77009505703422,Price model (ARIMAX)
-South 2,South,2,2022-04-18,576,26.77009505703422,Price model (ARIMAX)
-South 2,South,2,2022-04-25,579,26.77009505703422,Price model (ARIMAX)
-South 2,South,2,2022-05-02,580,26.77009505703422,Price model (ARIMAX)
-South 2,South,2,2022-05-09,580,26.77009505703422,Price model (ARIMAX)
-South 2,South,2,2022-05-16,580,26.77009505703422,Price model (ARIMAX)
-South 2,South,2,2022-05-23,580,26.77009505703422,Price model (ARIMAX)
-South 2,South,2,2022-05-30,580,26.77009505703422,Price model (ARIMAX)
-South 2,South,2,2022-06-06,580,26.77009505703422,Price model (ARIMAX)
-South 2,South,2,2022-06-13,580,26.77009505703422,Price model (ARIMAX)
-South 2,South,2,2022-06-20,580,26.77009505703422,Price model (ARIMAX)
-South 2,South,2,2022-06-27,580,26.77009505703422,Price model (ARIMAX)
-South 2,South,2,2022-07-04,580,26.77009505703422,Price model (ARIMAX)
-South 2,South,2,2022-07-11,580,26.77009505703422,Price model (ARIMAX)
-South 2,South,2,2022-07-18,580,26.77009505703422,Price model (ARIMAX)
-South 2,South,2,2022-07-25,580,26.77009505703422,Price model (ARIMAX)
-South 2,South,2,2022-08-01,580,26.77009505703422,Price model (ARIMAX)
-South 2,South,2,2022-08-08,580,26.77009505703422,Price model (ARIMAX)
-South 2,South,2,2022-08-15,580,26.77009505703422,Price model (ARIMAX)
-South 2,South,2,2022-08-22,580,26.77009505703422,Price model (ARIMAX)
-South 2,South,2,2022-08-29,580,26.77009505703422,Price model (ARIMAX)
-South 2,South,2,2022-09-05,580,26.77009505703422,Price model (ARIMAX)
-South 2,South,2,2022-09-12,580,26.77009505703422,Price model (ARIMAX)
-South 2,South,2,2022-09-19,580,26.77009505703422,Price model (ARIMAX)
-South 2,South,2,2022-09-26,580,26.77009505703422,Price model (ARIMAX)
-South 2,South,2,2022-10-03,580,26.77009505703422,Price model (ARIMAX)
-South 2,South,2,2022-10-10,580,26.77009505703422,Price model (ARIMAX)
-South 2,South,2,2022-10-17,580,26.77009505703422,Price model (ARIMAX)
-South 2,South,2,2022-10-24,580,26.77009505703422,Price model (ARIMAX)
-South 2,South,2,2022-10-31,580,26.77009505703422,Price model (ARIMAX)
-South 2,South,2,2022-11-07,580,26.77009505703422,Price model (ARIMAX)
-South 2,South,2,2022-11-14,580,26.77009505703422,Price model (ARIMAX)
-South 2,South,2,2022-11-21,1513,26.77009505703422,Price model (ARIMAX)
-South 2,South,2,2022-11-28,1513,26.77009505703422,Price model (ARIMAX)
-South 2,South,2,2022-12-05,848,26.77009505703422,Price model (ARIMAX)
-South 2,South,2,2022-12-12,848,26.77009505703422,Price model (ARIMAX)
-South 2,South,2,2022-12-19,848,26.77009505703422,Price model (ARIMAX)
-South 2,South,2,2022-12-26,580,26.77009505703422,Price model (ARIMAX)
-South 2,South,2,2023-01-02,580,26.77009505703422,Price model (ARIMAX)
-South 2,South,2,2023-01-09,580,26.77009505703422,Price model (ARIMAX)
-South 2,South,2,2023-01-16,580,26.77009505703422,Price model (ARIMAX)
-South 2,South,2,2023-01-23,580,26.77009505703422,Price model (ARIMAX)
-South 2,South,2,2023-01-30,580,26.77009505703422,Price model (ARIMAX)
-South 2,South,2,2023-02-06,580,26.77009505703422,Price model (ARIMAX)
-South 2,South,2,2023-02-13,580,26.77009505703422,Price model (ARIMAX)
-South 2,South,2,2023-02-20,580,26.77009505703422,Price model (ARIMAX)
-South 2,South,2,2023-02-27,580,26.77009505703422,Price model (ARIMAX)
-South 2,South,2,2023-03-06,580,26.77009505703422,Price model (ARIMAX)
-South 2,South,2,2023-03-13,580,26.77009505703422,Price model (ARIMAX)
-South 2,South,2,2023-03-20,580,26.77009505703422,Price model (ARIMAX)
-South 2,South,2,2023-03-27,580,26.77009505703422,Price model (ARIMAX)
-South 2,South,2,2023-04-03,580,26.77009505703422,Price model (ARIMAX)
-North 3,North,3,2022-04-11,835,33.89260869565218,Combination (seasonal x price)
-North 3,North,3,2022-04-18,1038,33.89260869565218,Combination (seasonal x price)
-North 3,North,3,2022-04-25,994,33.89260869565218,Combination (seasonal x price)
-North 3,North,3,2022-05-02,721,33.89260869565218,Combination (seasonal x price)
-North 3,North,3,2022-05-09,713,33.89260869565218,Combination (seasonal x price)
-North 3,North,3,2022-05-16,1038,33.89260869565218,Combination (seasonal x price)
-North 3,North,3,2022-05-23,708,33.89260869565218,Combination (seasonal x price)
-North 3,North,3,2022-05-30,651,33.89260869565218,Combination (seasonal x price)
-North 3,North,3,2022-06-06,623,33.89260869565218,Combination (seasonal x price)
-North 3,North,3,2022-06-13,603,33.89260869565218,Combination (seasonal x price)
-North 3,North,3,2022-06-20,603,33.89260869565218,Combination (seasonal x price)
-North 3,North,3,2022-06-27,605,33.89260869565218,Combination (seasonal x price)
-North 3,North,3,2022-07-04,605,33.89260869565218,Combination (seasonal x price)
-North 3,North,3,2022-07-11,613,33.89260869565218,Combination (seasonal x price)
-North 3,North,3,2022-07-18,658,33.89260869565218,Combination (seasonal x price)
-North 3,North,3,2022-07-25,648,33.89260869565218,Combination (seasonal x price)
-North 3,North,3,2022-08-01,659,33.89260869565218,Combination (seasonal x price)
-North 3,North,3,2022-08-08,659,33.89260869565218,Combination (seasonal x price)
-North 3,North,3,2022-08-15,728,33.89260869565218,Combination (seasonal x price)
-North 3,North,3,2022-08-22,801,33.89260869565218,Combination (seasonal x price)
-North 3,North,3,2022-08-29,801,33.89260869565218,Combination (seasonal x price)
-North 3,North,3,2022-09-05,823,33.89260869565218,Combination (seasonal x price)
-North 3,North,3,2022-09-12,823,33.89260869565218,Combination (seasonal x price)
-North 3,North,3,2022-09-19,937,33.89260869565218,Combination (seasonal x price)
-North 3,North,3,2022-09-26,1091,33.89260869565218,Combination (seasonal x price)
-North 3,North,3,2022-10-03,1091,33.89260869565218,Combination (seasonal x price)
-North 3,North,3,2022-10-10,937,33.89260869565218,Combination (seasonal x price)
-North 3,North,3,2022-10-17,937,33.89260869565218,Combination (seasonal x price)
-North 3,North,3,2022-10-24,891,33.89260869565218,Combination (seasonal x price)
-North 3,North,3,2022-10-31,891,33.89260869565218,Combination (seasonal x price)
-North 3,North,3,2022-11-07,1030,33.89260869565218,Combination (seasonal x price)
-North 3,North,3,2022-11-14,1269,33.89260869565218,Combination (seasonal x price)
-North 3,North,3,2022-11-21,1544,33.89260869565218,Combination (seasonal x price)
-North 3,North,3,2022-11-28,1544,33.89260869565218,Combination (seasonal x price)
-North 3,North,3,2022-12-05,1387,33.89260869565218,Combination (seasonal x price)
-North 3,North,3,2022-12-12,1387,33.89260869565218,Combination (seasonal x price)
-North 3,North,3,2022-12-19,1387,33.89260869565218,Combination (seasonal x price)
-North 3,North,3,2022-12-26,1276,33.89260869565218,Combination (seasonal x price)
-North 3,North,3,2023-01-02,1274,33.89260869565218,Combination (seasonal x price)
-North 3,North,3,2023-01-09,1437,33.89260869565218,Combination (seasonal x price)
-North 3,North,3,2023-01-16,1437,33.89260869565218,Combination (seasonal x price)
-North 3,North,3,2023-01-23,1274,33.89260869565218,Combination (seasonal x price)
-North 3,North,3,2023-01-30,1152,33.89260869565218,Combination (seasonal x price)
-North 3,North,3,2023-02-06,1033,33.89260869565218,Combination (seasonal x price)
-North 3,North,3,2023-02-13,1033,33.89260869565218,Combination (seasonal x price)
-North 3,North,3,2023-02-20,1067,33.89260869565218,Combination (seasonal x price)
-North 3,North,3,2023-02-27,1067,33.89260869565218,Combination (seasonal x price)
-North 3,North,3,2023-03-06,1067,33.89260869565218,Combination (seasonal x price)
-North 3,North,3,2023-03-13,1127,33.89260869565218,Combination (seasonal x price)
-North 3,North,3,2023-03-20,1127,33.89260869565218,Combination (seasonal x price)
-North 3,North,3,2023-03-27,1195,33.89260869565218,Combination (seasonal x price)
-North 3,North,3,2023-04-03,1260,33.89260869565218,Combination (seasonal x price)
-South 3,South,3,2022-04-11,932,32.25862483311082,Combination (seasonal x price)
-South 3,South,3,2022-04-18,846,32.25862483311082,Combination (seasonal x price)
-South 3,South,3,2022-04-25,808,32.25862483311082,Combination (seasonal x price)
-South 3,South,3,2022-05-02,806,32.25862483311082,Combination (seasonal x price)
-South 3,South,3,2022-05-09,922,32.25862483311082,Combination (seasonal x price)
-South 3,South,3,2022-05-16,1269,32.25862483311082,Combination (seasonal x price)
-South 3,South,3,2022-05-23,916,32.25862483311082,Combination (seasonal x price)
-South 3,South,3,2022-05-30,791,32.25862483311082,Combination (seasonal x price)
-South 3,South,3,2022-06-06,777,32.25862483311082,Combination (seasonal x price)
-South 3,South,3,2022-06-13,759,32.25862483311082,Combination (seasonal x price)
-South 3,South,3,2022-06-20,759,32.25862483311082,Combination (seasonal x price)
-South 3,South,3,2022-06-27,759,32.25862483311082,Combination (seasonal x price)
-South 3,South,3,2022-07-04,792,32.25862483311082,Combination (seasonal x price)
-South 3,South,3,2022-07-11,792,32.25862483311082,Combination (seasonal x price)
-South 3,South,3,2022-07-18,840,32.25862483311082,Combination (seasonal x price)
-South 3,South,3,2022-07-25,839,32.25862483311082,Combination (seasonal x price)
-South 3,South,3,2022-08-01,840,32.25862483311082,Combination (seasonal x price)
-South 3,South,3,2022-08-08,840,32.25862483311082,Combination (seasonal x price)
-South 3,South,3,2022-08-15,916,32.25862483311082,Combination (seasonal x price)
-South 3,South,3,2022-08-22,1025,32.25862483311082,Combination (seasonal x price)
-South 3,South,3,2022-08-29,1025,32.25862483311082,Combination (seasonal x price)
-South 3,South,3,2022-09-05,1025,32.25862483311082,Combination (seasonal x price)
-South 3,South,3,2022-09-12,1025,32.25862483311082,Combination (seasonal x price)
-South 3,South,3,2022-09-19,1144,32.25862483311082,Combination (seasonal x price)
-South 3,South,3,2022-09-26,1338,32.25862483311082,Combination (seasonal x price)
-South 3,South,3,2022-10-03,1338,32.25862483311082,Combination (seasonal x price)
-South 3,South,3,2022-10-10,1144,32.25862483311082,Combination (seasonal x price)
-South 3,South,3,2022-10-17,1144,32.25862483311082,Combination (seasonal x price)
-South 3,South,3,2022-10-24,1180,32.25862483311082,Combination (seasonal x price)
-South 3,South,3,2022-10-31,1180,32.25862483311082,Combination (seasonal x price)
-South 3,South,3,2022-11-07,1207,32.25862483311082,Combination (seasonal x price)
-South 3,South,3,2022-11-14,1378,32.25862483311082,Combination (seasonal x price)
-South 3,South,3,2022-11-21,1975,32.25862483311082,Combination (seasonal x price)
-South 3,South,3,2022-11-28,1975,32.25862483311082,Combination (seasonal x price)
-South 3,South,3,2022-12-05,1940,32.25862483311082,Combination (seasonal x price)
-South 3,South,3,2022-12-12,1926,32.25862483311082,Combination (seasonal x price)
-South 3,South,3,2022-12-19,1926,32.25862483311082,Combination (seasonal x price)
-South 3,South,3,2022-12-26,1700,32.25862483311082,Combination (seasonal x price)
-South 3,South,3,2023-01-02,1648,32.25862483311082,Combination (seasonal x price)
-South 3,South,3,2023-01-09,1876,32.25862483311082,Combination (seasonal x price)
-South 3,South,3,2023-01-16,1876,32.25862483311082,Combination (seasonal x price)
-South 3,South,3,2023-01-23,1648,32.25862483311082,Combination (seasonal x price)
-South 3,South,3,2023-01-30,1480,32.25862483311082,Combination (seasonal x price)
-South 3,South,3,2023-02-06,1328,32.25862483311082,Combination (seasonal x price)
-South 3,South,3,2023-02-13,1328,32.25862483311082,Combination (seasonal x price)
-South 3,South,3,2023-02-20,1431,32.25862483311082,Combination (seasonal x price)
-South 3,South,3,2023-02-27,1431,32.25862483311082,Combination (seasonal x price)
-South 3,South,3,2023-03-06,1431,32.25862483311082,Combination (seasonal x price)
-South 3,South,3,2023-03-13,1431,32.25862483311082,Combination (seasonal x price)
-South 3,South,3,2023-03-20,1431,32.25862483311082,Combination (seasonal x price)
-South 3,South,3,2023-03-27,1395,32.25862483311082,Combination (seasonal x price)
-South 3,South,3,2023-04-03,1472,32.25862483311082,Combination (seasonal x price)
-North 4,North,4,2022-04-11,868,33.65505912162162,Price model (ARIMAX)
-North 4,North,4,2022-04-18,739,33.65505912162162,Price model (ARIMAX)
-North 4,North,4,2022-04-25,677,33.65505912162162,Price model (ARIMAX)
-North 4,North,4,2022-05-02,646,33.65505912162162,Price model (ARIMAX)
-North 4,North,4,2022-05-09,630,33.65505912162162,Price model (ARIMAX)
-North 4,North,4,2022-05-16,622,33.65505912162162,Price model (ARIMAX)
-North 4,North,4,2022-05-23,617,33.65505912162162,Price model (ARIMAX)
-North 4,North,4,2022-05-30,615,33.65505912162162,Price model (ARIMAX)
-North 4,North,4,2022-06-06,613,33.65505912162162,Price model (ARIMAX)
-North 4,North,4,2022-06-13,613,33.65505912162162,Price model (ARIMAX)
-North 4,North,4,2022-06-20,612,33.65505912162162,Price model (ARIMAX)
-North 4,North,4,2022-06-27,612,33.65505912162162,Price model (ARIMAX)
-North 4,North,4,2022-07-04,612,33.65505912162162,Price model (ARIMAX)
-North 4,North,4,2022-07-11,612,33.65505912162162,Price model (ARIMAX)
-North 4,North,4,2022-07-18,612,33.65505912162162,Price model (ARIMAX)
-North 4,North,4,2022-07-25,612,33.65505912162162,Price model (ARIMAX)
-North 4,North,4,2022-08-01,612,33.65505912162162,Price model (ARIMAX)
-North 4,North,4,2022-08-08,612,33.65505912162162,Price model (ARIMAX)
-North 4,North,4,2022-08-15,612,33.65505912162162,Price model (ARIMAX)
-North 4,North,4,2022-08-22,612,33.65505912162162,Price model (ARIMAX)
-North 4,North,4,2022-08-29,612,33.65505912162162,Price model (ARIMAX)
-North 4,North,4,2022-09-05,612,33.65505912162162,Price model (ARIMAX)
-North 4,North,4,2022-09-12,612,33.65505912162162,Price model (ARIMAX)
-North 4,North,4,2022-09-19,612,33.65505912162162,Price model (ARIMAX)
-North 4,North,4,2022-09-26,612,33.65505912162162,Price model (ARIMAX)
-North 4,North,4,2022-10-03,612,33.65505912162162,Price model (ARIMAX)
-North 4,North,4,2022-10-10,612,33.65505912162162,Price model (ARIMAX)
-North 4,North,4,2022-10-17,612,33.65505912162162,Price model (ARIMAX)
-North 4,North,4,2022-10-24,612,33.65505912162162,Price model (ARIMAX)
-North 4,North,4,2022-10-31,612,33.65505912162162,Price model (ARIMAX)
-North 4,North,4,2022-11-07,612,33.65505912162162,Price model (ARIMAX)
-North 4,North,4,2022-11-14,612,33.65505912162162,Price model (ARIMAX)
-North 4,North,4,2022-11-21,824,33.65505912162162,Price model (ARIMAX)
-North 4,North,4,2022-11-28,824,33.65505912162162,Price model (ARIMAX)
-North 4,North,4,2022-12-05,724,33.65505912162162,Price model (ARIMAX)
-North 4,North,4,2022-12-12,724,33.65505912162162,Price model (ARIMAX)
-North 4,North,4,2022-12-19,724,33.65505912162162,Price model (ARIMAX)
-North 4,North,4,2022-12-26,612,33.65505912162162,Price model (ARIMAX)
-North 4,North,4,2023-01-02,612,33.65505912162162,Price model (ARIMAX)
-North 4,North,4,2023-01-09,612,33.65505912162162,Price model (ARIMAX)
-North 4,North,4,2023-01-16,612,33.65505912162162,Price model (ARIMAX)
-North 4,North,4,2023-01-23,612,33.65505912162162,Price model (ARIMAX)
-North 4,North,4,2023-01-30,612,33.65505912162162,Price model (ARIMAX)
-North 4,North,4,2023-02-06,612,33.65505912162162,Price model (ARIMAX)
-North 4,North,4,2023-02-13,612,33.65505912162162,Price model (ARIMAX)
-North 4,North,4,2023-02-20,612,33.65505912162162,Price model (ARIMAX)
-North 4,North,4,2023-02-27,612,33.65505912162162,Price model (ARIMAX)
-North 4,North,4,2023-03-06,612,33.65505912162162,Price model (ARIMAX)
-North 4,North,4,2023-03-13,612,33.65505912162162,Price model (ARIMAX)
-North 4,North,4,2023-03-20,612,33.65505912162162,Price model (ARIMAX)
-North 4,North,4,2023-03-27,612,33.65505912162162,Price model (ARIMAX)
-North 4,North,4,2023-04-03,612,33.65505912162162,Price model (ARIMAX)
-South 4,South,4,2022-04-11,1208,33.02188405797101,Price model (ARIMAX)
-South 4,South,4,2022-04-18,1017,33.02188405797101,Price model (ARIMAX)
-South 4,South,4,2022-04-25,926,33.02188405797101,Price model (ARIMAX)
-South 4,South,4,2022-05-02,879,33.02188405797101,Price model (ARIMAX)
-South 4,South,4,2022-05-09,855,33.02188405797101,Price model (ARIMAX)
-South 4,South,4,2022-05-16,842,33.02188405797101,Price model (ARIMAX)
-South 4,South,4,2022-05-23,835,33.02188405797101,Price model (ARIMAX)
-South 4,South,4,2022-05-30,831,33.02188405797101,Price model (ARIMAX)
-South 4,South,4,2022-06-06,829,33.02188405797101,Price model (ARIMAX)
-South 4,South,4,2022-06-13,828,33.02188405797101,Price model (ARIMAX)
-South 4,South,4,2022-06-20,827,33.02188405797101,Price model (ARIMAX)
-South 4,South,4,2022-06-27,827,33.02188405797101,Price model (ARIMAX)
-South 4,South,4,2022-07-04,826,33.02188405797101,Price model (ARIMAX)
-South 4,South,4,2022-07-11,826,33.02188405797101,Price model (ARIMAX)
-South 4,South,4,2022-07-18,826,33.02188405797101,Price model (ARIMAX)
-South 4,South,4,2022-07-25,826,33.02188405797101,Price model (ARIMAX)
-South 4,South,4,2022-08-01,826,33.02188405797101,Price model (ARIMAX)
-South 4,South,4,2022-08-08,826,33.02188405797101,Price model (ARIMAX)
-South 4,South,4,2022-08-15,826,33.02188405797101,Price model (ARIMAX)
-South 4,South,4,2022-08-22,826,33.02188405797101,Price model (ARIMAX)
-South 4,South,4,2022-08-29,826,33.02188405797101,Price model (ARIMAX)
-South 4,South,4,2022-09-05,826,33.02188405797101,Price model (ARIMAX)
-South 4,South,4,2022-09-12,826,33.02188405797101,Price model (ARIMAX)
-South 4,South,4,2022-09-19,826,33.02188405797101,Price model (ARIMAX)
-South 4,South,4,2022-09-26,826,33.02188405797101,Price model (ARIMAX)
-South 4,South,4,2022-10-03,826,33.02188405797101,Price model (ARIMAX)
-South 4,South,4,2022-10-10,826,33.02188405797101,Price model (ARIMAX)
-South 4,South,4,2022-10-17,826,33.02188405797101,Price model (ARIMAX)
-South 4,South,4,2022-10-24,826,33.02188405797101,Price model (ARIMAX)
-South 4,South,4,2022-10-31,826,33.02188405797101,Price model (ARIMAX)
-South 4,South,4,2022-11-07,826,33.02188405797101,Price model (ARIMAX)
-South 4,South,4,2022-11-14,826,33.02188405797101,Price model (ARIMAX)
-South 4,South,4,2022-11-21,1182,33.02188405797101,Price model (ARIMAX)
-South 4,South,4,2022-11-28,1182,33.02188405797101,Price model (ARIMAX)
-South 4,South,4,2022-12-05,1064,33.02188405797101,Price model (ARIMAX)
-South 4,South,4,2022-12-12,1064,33.02188405797101,Price model (ARIMAX)
-South 4,South,4,2022-12-19,1064,33.02188405797101,Price model (ARIMAX)
-South 4,South,4,2022-12-26,826,33.02188405797101,Price model (ARIMAX)
-South 4,South,4,2023-01-02,826,33.02188405797101,Price model (ARIMAX)
-South 4,South,4,2023-01-09,826,33.02188405797101,Price model (ARIMAX)
-South 4,South,4,2023-01-16,826,33.02188405797101,Price model (ARIMAX)
-South 4,South,4,2023-01-23,826,33.02188405797101,Price model (ARIMAX)
-South 4,South,4,2023-01-30,826,33.02188405797101,Price model (ARIMAX)
-South 4,South,4,2023-02-06,826,33.02188405797101,Price model (ARIMAX)
-South 4,South,4,2023-02-13,826,33.02188405797101,Price model (ARIMAX)
-South 4,South,4,2023-02-20,826,33.02188405797101,Price model (ARIMAX)
-South 4,South,4,2023-02-27,826,33.02188405797101,Price model (ARIMAX)
-South 4,South,4,2023-03-06,826,33.02188405797101,Price model (ARIMAX)
-South 4,South,4,2023-03-13,826,33.02188405797101,Price model (ARIMAX)
-South 4,South,4,2023-03-20,826,33.02188405797101,Price model (ARIMAX)
-South 4,South,4,2023-03-27,826,33.02188405797101,Price model (ARIMAX)
-South 4,South,4,2023-04-03,826,33.02188405797101,Price model (ARIMAX)
-North 5,North,5,2022-04-11,24,44.41954388978111,Seasonal (year-over-year)
-North 5,North,5,2022-04-18,24,44.41954388978111,Seasonal (year-over-year)
-North 5,North,5,2022-04-25,22,44.41954388978111,Seasonal (year-over-year)
-North 5,North,5,2022-05-02,20,44.41954388978111,Seasonal (year-over-year)
-North 5,North,5,2022-05-09,22,44.41954388978111,Seasonal (year-over-year)
-North 5,North,5,2022-05-16,22,44.41954388978111,Seasonal (year-over-year)
-North 5,North,5,2022-05-23,22,44.41954388978111,Seasonal (year-over-year)
-North 5,North,5,2022-05-30,20,44.41954388978111,Seasonal (year-over-year)
-North 5,North,5,2022-06-06,28,44.41954388978111,Seasonal (year-over-year)
-North 5,North,5,2022-06-13,24,44.41954388978111,Seasonal (year-over-year)
-North 5,North,5,2022-06-20,20,44.41954388978111,Seasonal (year-over-year)
-North 5,North,5,2022-06-27,24,44.41954388978111,Seasonal (year-over-year)
-North 5,North,5,2022-07-04,24,44.41954388978111,Seasonal (year-over-year)
-North 5,North,5,2022-07-11,20,44.41954388978111,Seasonal (year-over-year)
-North 5,North,5,2022-07-18,20,44.41954388978111,Seasonal (year-over-year)
-North 5,North,5,2022-07-25,20,44.41954388978111,Seasonal (year-over-year)
-North 5,North,5,2022-08-01,20,44.41954388978111,Seasonal (year-over-year)
-North 5,North,5,2022-08-08,16,44.41954388978111,Seasonal (year-over-year)
-North 5,North,5,2022-08-15,16,44.41954388978111,Seasonal (year-over-year)
-North 5,North,5,2022-08-22,16,44.41954388978111,Seasonal (year-over-year)
-North 5,North,5,2022-08-29,18,44.41954388978111,Seasonal (year-over-year)
-North 5,North,5,2022-09-05,16,44.41954388978111,Seasonal (year-over-year)
-North 5,North,5,2022-09-12,18,44.41954388978111,Seasonal (year-over-year)
-North 5,North,5,2022-09-19,18,44.41954388978111,Seasonal (year-over-year)
-North 5,North,5,2022-09-26,22,44.41954388978111,Seasonal (year-over-year)
-North 5,North,5,2022-10-03,22,44.41954388978111,Seasonal (year-over-year)
-North 5,North,5,2022-10-10,26,44.41954388978111,Seasonal (year-over-year)
-North 5,North,5,2022-10-17,22,44.41954388978111,Seasonal (year-over-year)
-North 5,North,5,2022-10-24,22,44.41954388978111,Seasonal (year-over-year)
-North 5,North,5,2022-10-31,22,44.41954388978111,Seasonal (year-over-year)
-North 5,North,5,2022-11-07,20,44.41954388978111,Seasonal (year-over-year)
-North 5,North,5,2022-11-14,20,44.41954388978111,Seasonal (year-over-year)
-North 5,North,5,2022-11-21,20,44.41954388978111,Seasonal (year-over-year)
-North 5,North,5,2022-11-28,20,44.41954388978111,Seasonal (year-over-year)
-North 5,North,5,2022-12-05,556,44.41954388978111,Seasonal (year-over-year)
-North 5,North,5,2022-12-12,770,44.41954388978111,Seasonal (year-over-year)
-North 5,North,5,2022-12-19,900,44.41954388978111,Seasonal (year-over-year)
-North 5,North,5,2022-12-26,1006,44.41954388978111,Seasonal (year-over-year)
-North 5,North,5,2023-01-02,1006,44.41954388978111,Seasonal (year-over-year)
-North 5,North,5,2023-01-09,1006,44.41954388978111,Seasonal (year-over-year)
-North 5,North,5,2023-01-16,952,44.41954388978111,Seasonal (year-over-year)
-North 5,North,5,2023-01-23,890,44.41954388978111,Seasonal (year-over-year)
-North 5,North,5,2023-01-30,626,44.41954388978111,Seasonal (year-over-year)
-North 5,North,5,2023-02-06,626,44.41954388978111,Seasonal (year-over-year)
-North 5,North,5,2023-02-13,626,44.41954388978111,Seasonal (year-over-year)
-North 5,North,5,2023-02-20,966,44.41954388978111,Seasonal (year-over-year)
-North 5,North,5,2023-02-27,966,44.41954388978111,Seasonal (year-over-year)
-North 5,North,5,2023-03-06,966,44.41954388978111,Seasonal (year-over-year)
-North 5,North,5,2023-03-13,688,44.41954388978111,Seasonal (year-over-year)
-North 5,North,5,2023-03-20,606,44.41954388978111,Seasonal (year-over-year)
-North 5,North,5,2023-03-27,337,44.41954388978111,Seasonal (year-over-year)
-North 5,North,5,2023-04-03,606,44.41954388978111,Seasonal (year-over-year)
-South 5,South,5,2022-04-11,44,42.519456023943306,Seasonal (year-over-year)
-South 5,South,5,2022-04-18,44,42.519456023943306,Seasonal (year-over-year)
-South 5,South,5,2022-04-25,46,42.519456023943306,Seasonal (year-over-year)
-South 5,South,5,2022-05-02,44,42.519456023943306,Seasonal (year-over-year)
-South 5,South,5,2022-05-09,46,42.519456023943306,Seasonal (year-over-year)
-South 5,South,5,2022-05-16,46,42.519456023943306,Seasonal (year-over-year)
-South 5,South,5,2022-05-23,46,42.519456023943306,Seasonal (year-over-year)
-South 5,South,5,2022-05-30,36,42.519456023943306,Seasonal (year-over-year)
-South 5,South,5,2022-06-06,56,42.519456023943306,Seasonal (year-over-year)
-South 5,South,5,2022-06-13,42,42.519456023943306,Seasonal (year-over-year)
-South 5,South,5,2022-06-20,36,42.519456023943306,Seasonal (year-over-year)
-South 5,South,5,2022-06-27,42,42.519456023943306,Seasonal (year-over-year)
-South 5,South,5,2022-07-04,42,42.519456023943306,Seasonal (year-over-year)
-South 5,South,5,2022-07-11,34,42.519456023943306,Seasonal (year-over-year)
-South 5,South,5,2022-07-18,34,42.519456023943306,Seasonal (year-over-year)
-South 5,South,5,2022-07-25,34,42.519456023943306,Seasonal (year-over-year)
-South 5,South,5,2022-08-01,34,42.519456023943306,Seasonal (year-over-year)
-South 5,South,5,2022-08-08,28,42.519456023943306,Seasonal (year-over-year)
-South 5,South,5,2022-08-15,28,42.519456023943306,Seasonal (year-over-year)
-South 5,South,5,2022-08-22,28,42.519456023943306,Seasonal (year-over-year)
-South 5,South,5,2022-08-29,36,42.519456023943306,Seasonal (year-over-year)
-South 5,South,5,2022-09-05,30,42.519456023943306,Seasonal (year-over-year)
-South 5,South,5,2022-09-12,36,42.519456023943306,Seasonal (year-over-year)
-South 5,South,5,2022-09-19,36,42.519456023943306,Seasonal (year-over-year)
-South 5,South,5,2022-09-26,48,42.519456023943306,Seasonal (year-over-year)
-South 5,South,5,2022-10-03,48,42.519456023943306,Seasonal (year-over-year)
-South 5,South,5,2022-10-10,52,42.519456023943306,Seasonal (year-over-year)
-South 5,South,5,2022-10-17,48,42.519456023943306,Seasonal (year-over-year)
-South 5,South,5,2022-10-24,48,42.519456023943306,Seasonal (year-over-year)
-South 5,South,5,2022-10-31,46,42.519456023943306,Seasonal (year-over-year)
-South 5,South,5,2022-11-07,40,42.519456023943306,Seasonal (year-over-year)
-South 5,South,5,2022-11-14,40,42.519456023943306,Seasonal (year-over-year)
-South 5,South,5,2022-11-21,40,42.519456023943306,Seasonal (year-over-year)
-South 5,South,5,2022-11-28,40,42.519456023943306,Seasonal (year-over-year)
-South 5,South,5,2022-12-05,426,42.519456023943306,Seasonal (year-over-year)
-South 5,South,5,2022-12-12,670,42.519456023943306,Seasonal (year-over-year)
-South 5,South,5,2022-12-19,1038,42.519456023943306,Seasonal (year-over-year)
-South 5,South,5,2022-12-26,1160,42.519456023943306,Seasonal (year-over-year)
-South 5,South,5,2023-01-02,1160,42.519456023943306,Seasonal (year-over-year)
-South 5,South,5,2023-01-09,1160,42.519456023943306,Seasonal (year-over-year)
-South 5,South,5,2023-01-16,1096,42.519456023943306,Seasonal (year-over-year)
-South 5,South,5,2023-01-23,1026,42.519456023943306,Seasonal (year-over-year)
-South 5,South,5,2023-01-30,724,42.519456023943306,Seasonal (year-over-year)
-South 5,South,5,2023-02-06,724,42.519456023943306,Seasonal (year-over-year)
-South 5,South,5,2023-02-13,724,42.519456023943306,Seasonal (year-over-year)
-South 5,South,5,2023-02-20,890,42.519456023943306,Seasonal (year-over-year)
-South 5,South,5,2023-02-27,890,42.519456023943306,Seasonal (year-over-year)
-South 5,South,5,2023-03-06,890,42.519456023943306,Seasonal (year-over-year)
-South 5,South,5,2023-03-13,724,42.519456023943306,Seasonal (year-over-year)
-South 5,South,5,2023-03-20,582,42.519456023943306,Seasonal (year-over-year)
-South 5,South,5,2023-03-27,348,42.519456023943306,Seasonal (year-over-year)
-South 5,South,5,2023-04-03,582,42.519456023943306,Seasonal (year-over-year)
+Series,Region,Product,Week,Forecast_units,Assumed_price_eur,Method,Fallback
+North 1,North,1,2022-04-11,516,32.44536945812808,"Combination, promotions removed",
+North 1,North,1,2022-04-18,517,32.44536945812808,"Combination, promotions removed",
+North 1,North,1,2022-04-25,519,32.44536945812808,"Combination, promotions removed",
+North 1,North,1,2022-05-02,519,32.44536945812808,"Combination, promotions removed",
+North 1,North,1,2022-05-09,519,32.44536945812808,"Combination, promotions removed",
+North 1,North,1,2022-05-16,519,32.44536945812808,"Combination, promotions removed",
+North 1,North,1,2022-05-23,519,32.44536945812808,"Combination, promotions removed",
+North 1,North,1,2022-05-30,519,32.44536945812808,"Combination, promotions removed",
+North 1,North,1,2022-06-06,519,32.44536945812808,"Combination, promotions removed",
+North 1,North,1,2022-06-13,526,32.44536945812808,"Combination, promotions removed",
+North 1,North,1,2022-06-20,526,32.44536945812808,"Combination, promotions removed",
+North 1,North,1,2022-06-27,537,32.44536945812808,"Combination, promotions removed",
+North 1,North,1,2022-07-04,537,32.44536945812808,"Combination, promotions removed",
+North 1,North,1,2022-07-11,620,32.44536945812808,"Combination, promotions removed",
+North 1,North,1,2022-07-18,620,32.44536945812808,"Combination, promotions removed",
+North 1,North,1,2022-07-25,620,32.44536945812808,"Combination, promotions removed",
+North 1,North,1,2022-08-01,597,32.44536945812808,"Combination, promotions removed",
+North 1,North,1,2022-08-08,620,32.44536945812808,"Combination, promotions removed",
+North 1,North,1,2022-08-15,620,32.44536945812808,"Combination, promotions removed",
+North 1,North,1,2022-08-22,597,32.44536945812808,"Combination, promotions removed",
+North 1,North,1,2022-08-29,597,32.44536945812808,"Combination, promotions removed",
+North 1,North,1,2022-09-05,574,32.44536945812808,"Combination, promotions removed",
+North 1,North,1,2022-09-12,574,32.44536945812808,"Combination, promotions removed",
+North 1,North,1,2022-09-19,574,32.44536945812808,"Combination, promotions removed",
+North 1,North,1,2022-09-26,574,32.44536945812808,"Combination, promotions removed",
+North 1,North,1,2022-10-03,574,32.44536945812808,"Combination, promotions removed",
+North 1,North,1,2022-10-10,571,32.44536945812808,"Combination, promotions removed",
+North 1,North,1,2022-10-17,571,32.44536945812808,"Combination, promotions removed",
+North 1,North,1,2022-10-24,571,32.44536945812808,"Combination, promotions removed",
+North 1,North,1,2022-10-31,574,32.44536945812808,"Combination, promotions removed",
+North 1,North,1,2022-11-07,574,32.44536945812808,"Combination, promotions removed",
+North 1,North,1,2022-11-14,588,32.44536945812808,"Combination, promotions removed",
+North 1,North,1,2022-11-21,719,32.44536945812808,"Combination, promotions removed",
+North 1,North,1,2022-11-28,719,32.44536945812808,"Combination, promotions removed",
+North 1,North,1,2022-12-05,768,32.44536945812808,"Combination, promotions removed",
+North 1,North,1,2022-12-12,768,32.44536945812808,"Combination, promotions removed",
+North 1,North,1,2022-12-19,768,32.44536945812808,"Combination, promotions removed",
+North 1,North,1,2022-12-26,620,32.44536945812808,"Combination, promotions removed",
+North 1,North,1,2023-01-02,620,32.44536945812808,"Combination, promotions removed",
+North 1,North,1,2023-01-09,573,32.44536945812808,"Combination, promotions removed",
+North 1,North,1,2023-01-16,573,32.44536945812808,"Combination, promotions removed",
+North 1,North,1,2023-01-23,592,32.44536945812808,"Combination, promotions removed",
+North 1,North,1,2023-01-30,592,32.44536945812808,"Combination, promotions removed",
+North 1,North,1,2023-02-06,592,32.44536945812808,"Combination, promotions removed",
+North 1,North,1,2023-02-13,592,32.44536945812808,"Combination, promotions removed",
+North 1,North,1,2023-02-20,535,32.44536945812808,"Combination, promotions removed",
+North 1,North,1,2023-02-27,535,32.44536945812808,"Combination, promotions removed",
+North 1,North,1,2023-03-06,535,32.44536945812808,"Combination, promotions removed",
+North 1,North,1,2023-03-13,534,32.44536945812808,"Combination, promotions removed",
+North 1,North,1,2023-03-20,531,32.44536945812808,"Combination, promotions removed",
+North 1,North,1,2023-03-27,530,32.44536945812808,"Combination, promotions removed",
+North 1,North,1,2023-04-03,528,32.44536945812808,"Combination, promotions removed",
+South 1,South,1,2022-04-11,648,30.92441489361702,"Combination, promotions removed",
+South 1,South,1,2022-04-18,653,30.92441489361702,"Combination, promotions removed",
+South 1,South,1,2022-04-25,654,30.92441489361702,"Combination, promotions removed",
+South 1,South,1,2022-05-02,654,30.92441489361702,"Combination, promotions removed",
+South 1,South,1,2022-05-09,654,30.92441489361702,"Combination, promotions removed",
+South 1,South,1,2022-05-16,654,30.92441489361702,"Combination, promotions removed",
+South 1,South,1,2022-05-23,654,30.92441489361702,"Combination, promotions removed",
+South 1,South,1,2022-05-30,654,30.92441489361702,"Combination, promotions removed",
+South 1,South,1,2022-06-06,654,30.92441489361702,"Combination, promotions removed",
+South 1,South,1,2022-06-13,656,30.92441489361702,"Combination, promotions removed",
+South 1,South,1,2022-06-20,687,30.92441489361702,"Combination, promotions removed",
+South 1,South,1,2022-06-27,687,30.92441489361702,"Combination, promotions removed",
+South 1,South,1,2022-07-04,687,30.92441489361702,"Combination, promotions removed",
+South 1,South,1,2022-07-11,819,30.92441489361702,"Combination, promotions removed",
+South 1,South,1,2022-07-18,819,30.92441489361702,"Combination, promotions removed",
+South 1,South,1,2022-07-25,819,30.92441489361702,"Combination, promotions removed",
+South 1,South,1,2022-08-01,808,30.92441489361702,"Combination, promotions removed",
+South 1,South,1,2022-08-08,819,30.92441489361702,"Combination, promotions removed",
+South 1,South,1,2022-08-15,839,30.92441489361702,"Combination, promotions removed",
+South 1,South,1,2022-08-22,808,30.92441489361702,"Combination, promotions removed",
+South 1,South,1,2022-08-29,808,30.92441489361702,"Combination, promotions removed",
+South 1,South,1,2022-09-05,759,30.92441489361702,"Combination, promotions removed",
+South 1,South,1,2022-09-12,744,30.92441489361702,"Combination, promotions removed",
+South 1,South,1,2022-09-19,744,30.92441489361702,"Combination, promotions removed",
+South 1,South,1,2022-09-26,717,30.92441489361702,"Combination, promotions removed",
+South 1,South,1,2022-10-03,744,30.92441489361702,"Combination, promotions removed",
+South 1,South,1,2022-10-10,744,30.92441489361702,"Combination, promotions removed",
+South 1,South,1,2022-10-17,744,30.92441489361702,"Combination, promotions removed",
+South 1,South,1,2022-10-24,744,30.92441489361702,"Combination, promotions removed",
+South 1,South,1,2022-10-31,744,30.92441489361702,"Combination, promotions removed",
+South 1,South,1,2022-11-07,744,30.92441489361702,"Combination, promotions removed",
+South 1,South,1,2022-11-14,758,30.92441489361702,"Combination, promotions removed",
+South 1,South,1,2022-11-21,872,30.92441489361702,"Combination, promotions removed",
+South 1,South,1,2022-11-28,872,30.92441489361702,"Combination, promotions removed",
+South 1,South,1,2022-12-05,1004,30.92441489361702,"Combination, promotions removed",
+South 1,South,1,2022-12-12,1007,30.92441489361702,"Combination, promotions removed",
+South 1,South,1,2022-12-19,1007,30.92441489361702,"Combination, promotions removed",
+South 1,South,1,2022-12-26,821,30.92441489361702,"Combination, promotions removed",
+South 1,South,1,2023-01-02,821,30.92441489361702,"Combination, promotions removed",
+South 1,South,1,2023-01-09,727,30.92441489361702,"Combination, promotions removed",
+South 1,South,1,2023-01-16,727,30.92441489361702,"Combination, promotions removed",
+South 1,South,1,2023-01-23,827,30.92441489361702,"Combination, promotions removed",
+South 1,South,1,2023-01-30,827,30.92441489361702,"Combination, promotions removed",
+South 1,South,1,2023-02-06,797,30.92441489361702,"Combination, promotions removed",
+South 1,South,1,2023-02-13,797,30.92441489361702,"Combination, promotions removed",
+South 1,South,1,2023-02-20,724,30.92441489361702,"Combination, promotions removed",
+South 1,South,1,2023-02-27,724,30.92441489361702,"Combination, promotions removed",
+South 1,South,1,2023-03-06,724,30.92441489361702,"Combination, promotions removed",
+South 1,South,1,2023-03-13,724,30.92441489361702,"Combination, promotions removed",
+South 1,South,1,2023-03-20,715,30.92441489361702,"Combination, promotions removed",
+South 1,South,1,2023-03-27,710,30.92441489361702,"Combination, promotions removed",
+South 1,South,1,2023-04-03,706,30.92441489361702,"Combination, promotions removed",
+North 2,North,2,2022-04-11,386,29.05,Price model (price effect ≤ 0),price term dropped (coefficient was positive)
+North 2,North,2,2022-04-18,385,29.05,Price model (price effect ≤ 0),price term dropped (coefficient was positive)
+North 2,North,2,2022-04-25,385,29.05,Price model (price effect ≤ 0),price term dropped (coefficient was positive)
+North 2,North,2,2022-05-02,385,29.05,Price model (price effect ≤ 0),price term dropped (coefficient was positive)
+North 2,North,2,2022-05-09,385,29.05,Price model (price effect ≤ 0),price term dropped (coefficient was positive)
+North 2,North,2,2022-05-16,385,29.05,Price model (price effect ≤ 0),price term dropped (coefficient was positive)
+North 2,North,2,2022-05-23,385,29.05,Price model (price effect ≤ 0),price term dropped (coefficient was positive)
+North 2,North,2,2022-05-30,385,29.05,Price model (price effect ≤ 0),price term dropped (coefficient was positive)
+North 2,North,2,2022-06-06,385,29.05,Price model (price effect ≤ 0),price term dropped (coefficient was positive)
+North 2,North,2,2022-06-13,385,29.05,Price model (price effect ≤ 0),price term dropped (coefficient was positive)
+North 2,North,2,2022-06-20,385,29.05,Price model (price effect ≤ 0),price term dropped (coefficient was positive)
+North 2,North,2,2022-06-27,385,29.05,Price model (price effect ≤ 0),price term dropped (coefficient was positive)
+North 2,North,2,2022-07-04,385,29.05,Price model (price effect ≤ 0),price term dropped (coefficient was positive)
+North 2,North,2,2022-07-11,385,29.05,Price model (price effect ≤ 0),price term dropped (coefficient was positive)
+North 2,North,2,2022-07-18,385,29.05,Price model (price effect ≤ 0),price term dropped (coefficient was positive)
+North 2,North,2,2022-07-25,385,29.05,Price model (price effect ≤ 0),price term dropped (coefficient was positive)
+North 2,North,2,2022-08-01,385,29.05,Price model (price effect ≤ 0),price term dropped (coefficient was positive)
+North 2,North,2,2022-08-08,385,29.05,Price model (price effect ≤ 0),price term dropped (coefficient was positive)
+North 2,North,2,2022-08-15,385,29.05,Price model (price effect ≤ 0),price term dropped (coefficient was positive)
+North 2,North,2,2022-08-22,385,29.05,Price model (price effect ≤ 0),price term dropped (coefficient was positive)
+North 2,North,2,2022-08-29,385,29.05,Price model (price effect ≤ 0),price term dropped (coefficient was positive)
+North 2,North,2,2022-09-05,385,29.05,Price model (price effect ≤ 0),price term dropped (coefficient was positive)
+North 2,North,2,2022-09-12,385,29.05,Price model (price effect ≤ 0),price term dropped (coefficient was positive)
+North 2,North,2,2022-09-19,385,29.05,Price model (price effect ≤ 0),price term dropped (coefficient was positive)
+North 2,North,2,2022-09-26,385,29.05,Price model (price effect ≤ 0),price term dropped (coefficient was positive)
+North 2,North,2,2022-10-03,385,29.05,Price model (price effect ≤ 0),price term dropped (coefficient was positive)
+North 2,North,2,2022-10-10,385,29.05,Price model (price effect ≤ 0),price term dropped (coefficient was positive)
+North 2,North,2,2022-10-17,385,29.05,Price model (price effect ≤ 0),price term dropped (coefficient was positive)
+North 2,North,2,2022-10-24,385,29.05,Price model (price effect ≤ 0),price term dropped (coefficient was positive)
+North 2,North,2,2022-10-31,385,29.05,Price model (price effect ≤ 0),price term dropped (coefficient was positive)
+North 2,North,2,2022-11-07,385,29.05,Price model (price effect ≤ 0),price term dropped (coefficient was positive)
+North 2,North,2,2022-11-14,385,29.05,Price model (price effect ≤ 0),price term dropped (coefficient was positive)
+North 2,North,2,2022-11-21,1440,29.05,Price model (price effect ≤ 0),price term dropped (coefficient was positive)
+North 2,North,2,2022-11-28,1440,29.05,Price model (price effect ≤ 0),price term dropped (coefficient was positive)
+North 2,North,2,2022-12-05,698,29.05,Price model (price effect ≤ 0),price term dropped (coefficient was positive)
+North 2,North,2,2022-12-12,698,29.05,Price model (price effect ≤ 0),price term dropped (coefficient was positive)
+North 2,North,2,2022-12-19,698,29.05,Price model (price effect ≤ 0),price term dropped (coefficient was positive)
+North 2,North,2,2022-12-26,385,29.05,Price model (price effect ≤ 0),price term dropped (coefficient was positive)
+North 2,North,2,2023-01-02,385,29.05,Price model (price effect ≤ 0),price term dropped (coefficient was positive)
+North 2,North,2,2023-01-09,385,29.05,Price model (price effect ≤ 0),price term dropped (coefficient was positive)
+North 2,North,2,2023-01-16,385,29.05,Price model (price effect ≤ 0),price term dropped (coefficient was positive)
+North 2,North,2,2023-01-23,385,29.05,Price model (price effect ≤ 0),price term dropped (coefficient was positive)
+North 2,North,2,2023-01-30,385,29.05,Price model (price effect ≤ 0),price term dropped (coefficient was positive)
+North 2,North,2,2023-02-06,385,29.05,Price model (price effect ≤ 0),price term dropped (coefficient was positive)
+North 2,North,2,2023-02-13,385,29.05,Price model (price effect ≤ 0),price term dropped (coefficient was positive)
+North 2,North,2,2023-02-20,385,29.05,Price model (price effect ≤ 0),price term dropped (coefficient was positive)
+North 2,North,2,2023-02-27,385,29.05,Price model (price effect ≤ 0),price term dropped (coefficient was positive)
+North 2,North,2,2023-03-06,385,29.05,Price model (price effect ≤ 0),price term dropped (coefficient was positive)
+North 2,North,2,2023-03-13,385,29.05,Price model (price effect ≤ 0),price term dropped (coefficient was positive)
+North 2,North,2,2023-03-20,385,29.05,Price model (price effect ≤ 0),price term dropped (coefficient was positive)
+North 2,North,2,2023-03-27,385,29.05,Price model (price effect ≤ 0),price term dropped (coefficient was positive)
+North 2,North,2,2023-04-03,385,29.05,Price model (price effect ≤ 0),price term dropped (coefficient was positive)
+South 2,South,2,2022-04-11,513,26.77009505703422,Price model (price effect ≤ 0),price term dropped (coefficient was positive)
+South 2,South,2,2022-04-18,508,26.77009505703422,Price model (price effect ≤ 0),price term dropped (coefficient was positive)
+South 2,South,2,2022-04-25,506,26.77009505703422,Price model (price effect ≤ 0),price term dropped (coefficient was positive)
+South 2,South,2,2022-05-02,506,26.77009505703422,Price model (price effect ≤ 0),price term dropped (coefficient was positive)
+South 2,South,2,2022-05-09,506,26.77009505703422,Price model (price effect ≤ 0),price term dropped (coefficient was positive)
+South 2,South,2,2022-05-16,506,26.77009505703422,Price model (price effect ≤ 0),price term dropped (coefficient was positive)
+South 2,South,2,2022-05-23,506,26.77009505703422,Price model (price effect ≤ 0),price term dropped (coefficient was positive)
+South 2,South,2,2022-05-30,506,26.77009505703422,Price model (price effect ≤ 0),price term dropped (coefficient was positive)
+South 2,South,2,2022-06-06,506,26.77009505703422,Price model (price effect ≤ 0),price term dropped (coefficient was positive)
+South 2,South,2,2022-06-13,506,26.77009505703422,Price model (price effect ≤ 0),price term dropped (coefficient was positive)
+South 2,South,2,2022-06-20,506,26.77009505703422,Price model (price effect ≤ 0),price term dropped (coefficient was positive)
+South 2,South,2,2022-06-27,506,26.77009505703422,Price model (price effect ≤ 0),price term dropped (coefficient was positive)
+South 2,South,2,2022-07-04,506,26.77009505703422,Price model (price effect ≤ 0),price term dropped (coefficient was positive)
+South 2,South,2,2022-07-11,506,26.77009505703422,Price model (price effect ≤ 0),price term dropped (coefficient was positive)
+South 2,South,2,2022-07-18,506,26.77009505703422,Price model (price effect ≤ 0),price term dropped (coefficient was positive)
+South 2,South,2,2022-07-25,506,26.77009505703422,Price model (price effect ≤ 0),price term dropped (coefficient was positive)
+South 2,South,2,2022-08-01,506,26.77009505703422,Price model (price effect ≤ 0),price term dropped (coefficient was positive)
+South 2,South,2,2022-08-08,506,26.77009505703422,Price model (price effect ≤ 0),price term dropped (coefficient was positive)
+South 2,South,2,2022-08-15,506,26.77009505703422,Price model (price effect ≤ 0),price term dropped (coefficient was positive)
+South 2,South,2,2022-08-22,506,26.77009505703422,Price model (price effect ≤ 0),price term dropped (coefficient was positive)
+South 2,South,2,2022-08-29,506,26.77009505703422,Price model (price effect ≤ 0),price term dropped (coefficient was positive)
+South 2,South,2,2022-09-05,506,26.77009505703422,Price model (price effect ≤ 0),price term dropped (coefficient was positive)
+South 2,South,2,2022-09-12,506,26.77009505703422,Price model (price effect ≤ 0),price term dropped (coefficient was positive)
+South 2,South,2,2022-09-19,506,26.77009505703422,Price model (price effect ≤ 0),price term dropped (coefficient was positive)
+South 2,South,2,2022-09-26,506,26.77009505703422,Price model (price effect ≤ 0),price term dropped (coefficient was positive)
+South 2,South,2,2022-10-03,506,26.77009505703422,Price model (price effect ≤ 0),price term dropped (coefficient was positive)
+South 2,South,2,2022-10-10,506,26.77009505703422,Price model (price effect ≤ 0),price term dropped (coefficient was positive)
+South 2,South,2,2022-10-17,506,26.77009505703422,Price model (price effect ≤ 0),price term dropped (coefficient was positive)
+South 2,South,2,2022-10-24,506,26.77009505703422,Price model (price effect ≤ 0),price term dropped (coefficient was positive)
+South 2,South,2,2022-10-31,506,26.77009505703422,Price model (price effect ≤ 0),price term dropped (coefficient was positive)
+South 2,South,2,2022-11-07,506,26.77009505703422,Price model (price effect ≤ 0),price term dropped (coefficient was positive)
+South 2,South,2,2022-11-14,506,26.77009505703422,Price model (price effect ≤ 0),price term dropped (coefficient was positive)
+South 2,South,2,2022-11-21,1650,26.77009505703422,Price model (price effect ≤ 0),price term dropped (coefficient was positive)
+South 2,South,2,2022-11-28,1650,26.77009505703422,Price model (price effect ≤ 0),price term dropped (coefficient was positive)
+South 2,South,2,2022-12-05,923,26.77009505703422,Price model (price effect ≤ 0),price term dropped (coefficient was positive)
+South 2,South,2,2022-12-12,923,26.77009505703422,Price model (price effect ≤ 0),price term dropped (coefficient was positive)
+South 2,South,2,2022-12-19,923,26.77009505703422,Price model (price effect ≤ 0),price term dropped (coefficient was positive)
+South 2,South,2,2022-12-26,506,26.77009505703422,Price model (price effect ≤ 0),price term dropped (coefficient was positive)
+South 2,South,2,2023-01-02,506,26.77009505703422,Price model (price effect ≤ 0),price term dropped (coefficient was positive)
+South 2,South,2,2023-01-09,506,26.77009505703422,Price model (price effect ≤ 0),price term dropped (coefficient was positive)
+South 2,South,2,2023-01-16,506,26.77009505703422,Price model (price effect ≤ 0),price term dropped (coefficient was positive)
+South 2,South,2,2023-01-23,506,26.77009505703422,Price model (price effect ≤ 0),price term dropped (coefficient was positive)
+South 2,South,2,2023-01-30,506,26.77009505703422,Price model (price effect ≤ 0),price term dropped (coefficient was positive)
+South 2,South,2,2023-02-06,506,26.77009505703422,Price model (price effect ≤ 0),price term dropped (coefficient was positive)
+South 2,South,2,2023-02-13,506,26.77009505703422,Price model (price effect ≤ 0),price term dropped (coefficient was positive)
+South 2,South,2,2023-02-20,506,26.77009505703422,Price model (price effect ≤ 0),price term dropped (coefficient was positive)
+South 2,South,2,2023-02-27,506,26.77009505703422,Price model (price effect ≤ 0),price term dropped (coefficient was positive)
+South 2,South,2,2023-03-06,506,26.77009505703422,Price model (price effect ≤ 0),price term dropped (coefficient was positive)
+South 2,South,2,2023-03-13,506,26.77009505703422,Price model (price effect ≤ 0),price term dropped (coefficient was positive)
+South 2,South,2,2023-03-20,506,26.77009505703422,Price model (price effect ≤ 0),price term dropped (coefficient was positive)
+South 2,South,2,2023-03-27,506,26.77009505703422,Price model (price effect ≤ 0),price term dropped (coefficient was positive)
+South 2,South,2,2023-04-03,506,26.77009505703422,Price model (price effect ≤ 0),price term dropped (coefficient was positive)
+North 3,North,3,2022-04-11,749,33.89260869565218,"Seasonal, promotions removed",
+North 3,North,3,2022-04-18,749,33.89260869565218,"Seasonal, promotions removed",
+North 3,North,3,2022-04-25,749,33.89260869565218,"Seasonal, promotions removed",
+North 3,North,3,2022-05-02,724,33.89260869565218,"Seasonal, promotions removed",
+North 3,North,3,2022-05-09,724,33.89260869565218,"Seasonal, promotions removed",
+North 3,North,3,2022-05-16,824,33.89260869565218,"Seasonal, promotions removed",
+North 3,North,3,2022-05-23,824,33.89260869565218,"Seasonal, promotions removed",
+North 3,North,3,2022-05-30,698,33.89260869565218,"Seasonal, promotions removed",
+North 3,North,3,2022-06-06,640,33.89260869565218,"Seasonal, promotions removed",
+North 3,North,3,2022-06-13,600,33.89260869565218,"Seasonal, promotions removed",
+North 3,North,3,2022-06-20,600,33.89260869565218,"Seasonal, promotions removed",
+North 3,North,3,2022-06-27,604,33.89260869565218,"Seasonal, promotions removed",
+North 3,North,3,2022-07-04,604,33.89260869565218,"Seasonal, promotions removed",
+North 3,North,3,2022-07-11,620,33.89260869565218,"Seasonal, promotions removed",
+North 3,North,3,2022-07-18,714,33.89260869565218,"Seasonal, promotions removed",
+North 3,North,3,2022-07-25,694,33.89260869565218,"Seasonal, promotions removed",
+North 3,North,3,2022-08-01,718,33.89260869565218,"Seasonal, promotions removed",
+North 3,North,3,2022-08-08,718,33.89260869565218,"Seasonal, promotions removed",
+North 3,North,3,2022-08-15,876,33.89260869565218,"Seasonal, promotions removed",
+North 3,North,3,2022-08-22,1060,33.89260869565218,"Seasonal, promotions removed",
+North 3,North,3,2022-08-29,1060,33.89260869565218,"Seasonal, promotions removed",
+North 3,North,3,2022-09-05,1118,33.89260869565218,"Seasonal, promotions removed",
+North 3,North,3,2022-09-12,1118,33.89260869565218,"Seasonal, promotions removed",
+North 3,North,3,2022-09-19,1448,33.89260869565218,"Seasonal, promotions removed",
+North 3,North,3,2022-09-26,1966,33.89260869565218,"Seasonal, promotions removed",
+North 3,North,3,2022-10-03,1966,33.89260869565218,"Seasonal, promotions removed",
+North 3,North,3,2022-10-10,1448,33.89260869565218,"Seasonal, promotions removed",
+North 3,North,3,2022-10-17,1448,33.89260869565218,"Seasonal, promotions removed",
+North 3,North,3,2022-10-24,1312,33.89260869565218,"Seasonal, promotions removed",
+North 3,North,3,2022-10-31,1312,33.89260869565218,"Seasonal, promotions removed",
+North 3,North,3,2022-11-07,1752,33.89260869565218,"Seasonal, promotions removed",
+North 3,North,3,2022-11-14,2656,33.89260869565218,"Seasonal, promotions removed",
+North 3,North,3,2022-11-21,2656,33.89260869565218,"Seasonal, promotions removed",
+North 3,North,3,2022-11-28,2686,33.89260869565218,"Seasonal, promotions removed",
+North 3,North,3,2022-12-05,2656,33.89260869565218,"Seasonal, promotions removed",
+North 3,North,3,2022-12-12,1752,33.89260869565218,"Seasonal, promotions removed",
+North 3,North,3,2022-12-19,1752,33.89260869565218,"Seasonal, promotions removed",
+North 3,North,3,2022-12-26,1762,33.89260869565218,"Seasonal, promotions removed",
+North 3,North,3,2023-01-02,1762,33.89260869565218,"Seasonal, promotions removed",
+North 3,North,3,2023-01-09,1762,33.89260869565218,"Seasonal, promotions removed",
+North 3,North,3,2023-01-16,1762,33.89260869565218,"Seasonal, promotions removed",
+North 3,North,3,2023-01-23,1762,33.89260869565218,"Seasonal, promotions removed",
+North 3,North,3,2023-01-30,1762,33.89260869565218,"Seasonal, promotions removed",
+North 3,North,3,2023-02-06,1762,33.89260869565218,"Seasonal, promotions removed",
+North 3,North,3,2023-02-13,1762,33.89260869565218,"Seasonal, promotions removed",
+North 3,North,3,2023-02-20,1880,33.89260869565218,"Seasonal, promotions removed",
+North 3,North,3,2023-02-27,1880,33.89260869565218,"Seasonal, promotions removed",
+North 3,North,3,2023-03-06,1880,33.89260869565218,"Seasonal, promotions removed",
+North 3,North,3,2023-03-13,2096,33.89260869565218,"Seasonal, promotions removed",
+North 3,North,3,2023-03-20,2096,33.89260869565218,"Seasonal, promotions removed",
+North 3,North,3,2023-03-27,2358,33.89260869565218,"Seasonal, promotions removed",
+North 3,North,3,2023-04-03,2620,33.89260869565218,"Seasonal, promotions removed",
+South 3,South,3,2022-04-11,944,32.25862483311082,"Seasonal, promotions removed",
+South 3,South,3,2022-04-18,944,32.25862483311082,"Seasonal, promotions removed",
+South 3,South,3,2022-04-25,944,32.25862483311082,"Seasonal, promotions removed",
+South 3,South,3,2022-05-02,838,32.25862483311082,"Seasonal, promotions removed",
+South 3,South,3,2022-05-09,838,32.25862483311082,"Seasonal, promotions removed",
+South 3,South,3,2022-05-16,1120,32.25862483311082,"Seasonal, promotions removed",
+South 3,South,3,2022-05-23,1120,32.25862483311082,"Seasonal, promotions removed",
+South 3,South,3,2022-05-30,838,32.25862483311082,"Seasonal, promotions removed",
+South 3,South,3,2022-06-06,808,32.25862483311082,"Seasonal, promotions removed",
+South 3,South,3,2022-06-13,772,32.25862483311082,"Seasonal, promotions removed",
+South 3,South,3,2022-06-20,772,32.25862483311082,"Seasonal, promotions removed",
+South 3,South,3,2022-06-27,772,32.25862483311082,"Seasonal, promotions removed",
+South 3,South,3,2022-07-04,842,32.25862483311082,"Seasonal, promotions removed",
+South 3,South,3,2022-07-11,842,32.25862483311082,"Seasonal, promotions removed",
+South 3,South,3,2022-07-18,946,32.25862483311082,"Seasonal, promotions removed",
+South 3,South,3,2022-07-25,944,32.25862483311082,"Seasonal, promotions removed",
+South 3,South,3,2022-08-01,946,32.25862483311082,"Seasonal, promotions removed",
+South 3,South,3,2022-08-08,946,32.25862483311082,"Seasonal, promotions removed",
+South 3,South,3,2022-08-15,1126,32.25862483311082,"Seasonal, promotions removed",
+South 3,South,3,2022-08-22,1408,32.25862483311082,"Seasonal, promotions removed",
+South 3,South,3,2022-08-29,1408,32.25862483311082,"Seasonal, promotions removed",
+South 3,South,3,2022-09-05,1408,32.25862483311082,"Seasonal, promotions removed",
+South 3,South,3,2022-09-12,1408,32.25862483311082,"Seasonal, promotions removed",
+South 3,South,3,2022-09-19,1754,32.25862483311082,"Seasonal, promotions removed",
+South 3,South,3,2022-09-26,2400,32.25862483311082,"Seasonal, promotions removed",
+South 3,South,3,2022-10-03,2400,32.25862483311082,"Seasonal, promotions removed",
+South 3,South,3,2022-10-10,1754,32.25862483311082,"Seasonal, promotions removed",
+South 3,South,3,2022-10-17,1754,32.25862483311082,"Seasonal, promotions removed",
+South 3,South,3,2022-10-24,1868,32.25862483311082,"Seasonal, promotions removed",
+South 3,South,3,2022-10-31,1868,32.25862483311082,"Seasonal, promotions removed",
+South 3,South,3,2022-11-07,1954,32.25862483311082,"Seasonal, promotions removed",
+South 3,South,3,2022-11-14,2546,32.25862483311082,"Seasonal, promotions removed",
+South 3,South,3,2022-11-21,2546,32.25862483311082,"Seasonal, promotions removed",
+South 3,South,3,2022-11-28,3876,32.25862483311082,"Seasonal, promotions removed",
+South 3,South,3,2022-12-05,3876,32.25862483311082,"Seasonal, promotions removed",
+South 3,South,3,2022-12-12,2696,32.25862483311082,"Seasonal, promotions removed",
+South 3,South,3,2022-12-19,2696,32.25862483311082,"Seasonal, promotions removed",
+South 3,South,3,2022-12-26,2696,32.25862483311082,"Seasonal, promotions removed",
+South 3,South,3,2023-01-02,2696,32.25862483311082,"Seasonal, promotions removed",
+South 3,South,3,2023-01-09,2696,32.25862483311082,"Seasonal, promotions removed",
+South 3,South,3,2023-01-16,2696,32.25862483311082,"Seasonal, promotions removed",
+South 3,South,3,2023-01-23,2696,32.25862483311082,"Seasonal, promotions removed",
+South 3,South,3,2023-01-30,2696,32.25862483311082,"Seasonal, promotions removed",
+South 3,South,3,2023-02-06,2530,32.25862483311082,"Seasonal, promotions removed",
+South 3,South,3,2023-02-13,2530,32.25862483311082,"Seasonal, promotions removed",
+South 3,South,3,2023-02-20,2744,32.25862483311082,"Seasonal, promotions removed",
+South 3,South,3,2023-02-27,2744,32.25862483311082,"Seasonal, promotions removed",
+South 3,South,3,2023-03-06,2744,32.25862483311082,"Seasonal, promotions removed",
+South 3,South,3,2023-03-13,2744,32.25862483311082,"Seasonal, promotions removed",
+South 3,South,3,2023-03-20,2744,32.25862483311082,"Seasonal, promotions removed",
+South 3,South,3,2023-03-27,2610,32.25862483311082,"Seasonal, promotions removed",
+South 3,South,3,2023-04-03,2906,32.25862483311082,"Seasonal, promotions removed",
+North 4,North,4,2022-04-11,890,33.65505912162162,Price model (price effect ≤ 0),price term dropped (coefficient was positive)
+North 4,North,4,2022-04-18,748,33.65505912162162,Price model (price effect ≤ 0),price term dropped (coefficient was positive)
+North 4,North,4,2022-04-25,682,33.65505912162162,Price model (price effect ≤ 0),price term dropped (coefficient was positive)
+North 4,North,4,2022-05-02,648,33.65505912162162,Price model (price effect ≤ 0),price term dropped (coefficient was positive)
+North 4,North,4,2022-05-09,631,33.65505912162162,Price model (price effect ≤ 0),price term dropped (coefficient was positive)
+North 4,North,4,2022-05-16,622,33.65505912162162,Price model (price effect ≤ 0),price term dropped (coefficient was positive)
+North 4,North,4,2022-05-23,617,33.65505912162162,Price model (price effect ≤ 0),price term dropped (coefficient was positive)
+North 4,North,4,2022-05-30,614,33.65505912162162,Price model (price effect ≤ 0),price term dropped (coefficient was positive)
+North 4,North,4,2022-06-06,613,33.65505912162162,Price model (price effect ≤ 0),price term dropped (coefficient was positive)
+North 4,North,4,2022-06-13,612,33.65505912162162,Price model (price effect ≤ 0),price term dropped (coefficient was positive)
+North 4,North,4,2022-06-20,612,33.65505912162162,Price model (price effect ≤ 0),price term dropped (coefficient was positive)
+North 4,North,4,2022-06-27,612,33.65505912162162,Price model (price effect ≤ 0),price term dropped (coefficient was positive)
+North 4,North,4,2022-07-04,611,33.65505912162162,Price model (price effect ≤ 0),price term dropped (coefficient was positive)
+North 4,North,4,2022-07-11,611,33.65505912162162,Price model (price effect ≤ 0),price term dropped (coefficient was positive)
+North 4,North,4,2022-07-18,611,33.65505912162162,Price model (price effect ≤ 0),price term dropped (coefficient was positive)
+North 4,North,4,2022-07-25,611,33.65505912162162,Price model (price effect ≤ 0),price term dropped (coefficient was positive)
+North 4,North,4,2022-08-01,611,33.65505912162162,Price model (price effect ≤ 0),price term dropped (coefficient was positive)
+North 4,North,4,2022-08-08,611,33.65505912162162,Price model (price effect ≤ 0),price term dropped (coefficient was positive)
+North 4,North,4,2022-08-15,611,33.65505912162162,Price model (price effect ≤ 0),price term dropped (coefficient was positive)
+North 4,North,4,2022-08-22,611,33.65505912162162,Price model (price effect ≤ 0),price term dropped (coefficient was positive)
+North 4,North,4,2022-08-29,611,33.65505912162162,Price model (price effect ≤ 0),price term dropped (coefficient was positive)
+North 4,North,4,2022-09-05,611,33.65505912162162,Price model (price effect ≤ 0),price term dropped (coefficient was positive)
+North 4,North,4,2022-09-12,611,33.65505912162162,Price model (price effect ≤ 0),price term dropped (coefficient was positive)
+North 4,North,4,2022-09-19,611,33.65505912162162,Price model (price effect ≤ 0),price term dropped (coefficient was positive)
+North 4,North,4,2022-09-26,611,33.65505912162162,Price model (price effect ≤ 0),price term dropped (coefficient was positive)
+North 4,North,4,2022-10-03,611,33.65505912162162,Price model (price effect ≤ 0),price term dropped (coefficient was positive)
+North 4,North,4,2022-10-10,611,33.65505912162162,Price model (price effect ≤ 0),price term dropped (coefficient was positive)
+North 4,North,4,2022-10-17,611,33.65505912162162,Price model (price effect ≤ 0),price term dropped (coefficient was positive)
+North 4,North,4,2022-10-24,611,33.65505912162162,Price model (price effect ≤ 0),price term dropped (coefficient was positive)
+North 4,North,4,2022-10-31,611,33.65505912162162,Price model (price effect ≤ 0),price term dropped (coefficient was positive)
+North 4,North,4,2022-11-07,611,33.65505912162162,Price model (price effect ≤ 0),price term dropped (coefficient was positive)
+North 4,North,4,2022-11-14,611,33.65505912162162,Price model (price effect ≤ 0),price term dropped (coefficient was positive)
+North 4,North,4,2022-11-21,800,33.65505912162162,Price model (price effect ≤ 0),price term dropped (coefficient was positive)
+North 4,North,4,2022-11-28,800,33.65505912162162,Price model (price effect ≤ 0),price term dropped (coefficient was positive)
+North 4,North,4,2022-12-05,718,33.65505912162162,Price model (price effect ≤ 0),price term dropped (coefficient was positive)
+North 4,North,4,2022-12-12,718,33.65505912162162,Price model (price effect ≤ 0),price term dropped (coefficient was positive)
+North 4,North,4,2022-12-19,718,33.65505912162162,Price model (price effect ≤ 0),price term dropped (coefficient was positive)
+North 4,North,4,2022-12-26,611,33.65505912162162,Price model (price effect ≤ 0),price term dropped (coefficient was positive)
+North 4,North,4,2023-01-02,611,33.65505912162162,Price model (price effect ≤ 0),price term dropped (coefficient was positive)
+North 4,North,4,2023-01-09,611,33.65505912162162,Price model (price effect ≤ 0),price term dropped (coefficient was positive)
+North 4,North,4,2023-01-16,611,33.65505912162162,Price model (price effect ≤ 0),price term dropped (coefficient was positive)
+North 4,North,4,2023-01-23,611,33.65505912162162,Price model (price effect ≤ 0),price term dropped (coefficient was positive)
+North 4,North,4,2023-01-30,611,33.65505912162162,Price model (price effect ≤ 0),price term dropped (coefficient was positive)
+North 4,North,4,2023-02-06,611,33.65505912162162,Price model (price effect ≤ 0),price term dropped (coefficient was positive)
+North 4,North,4,2023-02-13,611,33.65505912162162,Price model (price effect ≤ 0),price term dropped (coefficient was positive)
+North 4,North,4,2023-02-20,611,33.65505912162162,Price model (price effect ≤ 0),price term dropped (coefficient was positive)
+North 4,North,4,2023-02-27,611,33.65505912162162,Price model (price effect ≤ 0),price term dropped (coefficient was positive)
+North 4,North,4,2023-03-06,611,33.65505912162162,Price model (price effect ≤ 0),price term dropped (coefficient was positive)
+North 4,North,4,2023-03-13,611,33.65505912162162,Price model (price effect ≤ 0),price term dropped (coefficient was positive)
+North 4,North,4,2023-03-20,611,33.65505912162162,Price model (price effect ≤ 0),price term dropped (coefficient was positive)
+North 4,North,4,2023-03-27,611,33.65505912162162,Price model (price effect ≤ 0),price term dropped (coefficient was positive)
+North 4,North,4,2023-04-03,611,33.65505912162162,Price model (price effect ≤ 0),price term dropped (coefficient was positive)
+South 4,South,4,2022-04-11,1247,33.02188405797101,Price model (price effect ≤ 0),price term dropped (coefficient was positive)
+South 4,South,4,2022-04-18,1031,33.02188405797101,Price model (price effect ≤ 0),price term dropped (coefficient was positive)
+South 4,South,4,2022-04-25,930,33.02188405797101,Price model (price effect ≤ 0),price term dropped (coefficient was positive)
+South 4,South,4,2022-05-02,879,33.02188405797101,Price model (price effect ≤ 0),price term dropped (coefficient was positive)
+South 4,South,4,2022-05-09,853,33.02188405797101,Price model (price effect ≤ 0),price term dropped (coefficient was positive)
+South 4,South,4,2022-05-16,839,33.02188405797101,Price model (price effect ≤ 0),price term dropped (coefficient was positive)
+South 4,South,4,2022-05-23,832,33.02188405797101,Price model (price effect ≤ 0),price term dropped (coefficient was positive)
+South 4,South,4,2022-05-30,828,33.02188405797101,Price model (price effect ≤ 0),price term dropped (coefficient was positive)
+South 4,South,4,2022-06-06,826,33.02188405797101,Price model (price effect ≤ 0),price term dropped (coefficient was positive)
+South 4,South,4,2022-06-13,824,33.02188405797101,Price model (price effect ≤ 0),price term dropped (coefficient was positive)
+South 4,South,4,2022-06-20,824,33.02188405797101,Price model (price effect ≤ 0),price term dropped (coefficient was positive)
+South 4,South,4,2022-06-27,823,33.02188405797101,Price model (price effect ≤ 0),price term dropped (coefficient was positive)
+South 4,South,4,2022-07-04,823,33.02188405797101,Price model (price effect ≤ 0),price term dropped (coefficient was positive)
+South 4,South,4,2022-07-11,823,33.02188405797101,Price model (price effect ≤ 0),price term dropped (coefficient was positive)
+South 4,South,4,2022-07-18,823,33.02188405797101,Price model (price effect ≤ 0),price term dropped (coefficient was positive)
+South 4,South,4,2022-07-25,823,33.02188405797101,Price model (price effect ≤ 0),price term dropped (coefficient was positive)
+South 4,South,4,2022-08-01,823,33.02188405797101,Price model (price effect ≤ 0),price term dropped (coefficient was positive)
+South 4,South,4,2022-08-08,823,33.02188405797101,Price model (price effect ≤ 0),price term dropped (coefficient was positive)
+South 4,South,4,2022-08-15,823,33.02188405797101,Price model (price effect ≤ 0),price term dropped (coefficient was positive)
+South 4,South,4,2022-08-22,823,33.02188405797101,Price model (price effect ≤ 0),price term dropped (coefficient was positive)
+South 4,South,4,2022-08-29,823,33.02188405797101,Price model (price effect ≤ 0),price term dropped (coefficient was positive)
+South 4,South,4,2022-09-05,823,33.02188405797101,Price model (price effect ≤ 0),price term dropped (coefficient was positive)
+South 4,South,4,2022-09-12,823,33.02188405797101,Price model (price effect ≤ 0),price term dropped (coefficient was positive)
+South 4,South,4,2022-09-19,823,33.02188405797101,Price model (price effect ≤ 0),price term dropped (coefficient was positive)
+South 4,South,4,2022-09-26,823,33.02188405797101,Price model (price effect ≤ 0),price term dropped (coefficient was positive)
+South 4,South,4,2022-10-03,823,33.02188405797101,Price model (price effect ≤ 0),price term dropped (coefficient was positive)
+South 4,South,4,2022-10-10,823,33.02188405797101,Price model (price effect ≤ 0),price term dropped (coefficient was positive)
+South 4,South,4,2022-10-17,823,33.02188405797101,Price model (price effect ≤ 0),price term dropped (coefficient was positive)
+South 4,South,4,2022-10-24,823,33.02188405797101,Price model (price effect ≤ 0),price term dropped (coefficient was positive)
+South 4,South,4,2022-10-31,823,33.02188405797101,Price model (price effect ≤ 0),price term dropped (coefficient was positive)
+South 4,South,4,2022-11-07,823,33.02188405797101,Price model (price effect ≤ 0),price term dropped (coefficient was positive)
+South 4,South,4,2022-11-14,823,33.02188405797101,Price model (price effect ≤ 0),price term dropped (coefficient was positive)
+South 4,South,4,2022-11-21,1117,33.02188405797101,Price model (price effect ≤ 0),price term dropped (coefficient was positive)
+South 4,South,4,2022-11-28,1117,33.02188405797101,Price model (price effect ≤ 0),price term dropped (coefficient was positive)
+South 4,South,4,2022-12-05,1036,33.02188405797101,Price model (price effect ≤ 0),price term dropped (coefficient was positive)
+South 4,South,4,2022-12-12,1036,33.02188405797101,Price model (price effect ≤ 0),price term dropped (coefficient was positive)
+South 4,South,4,2022-12-19,1036,33.02188405797101,Price model (price effect ≤ 0),price term dropped (coefficient was positive)
+South 4,South,4,2022-12-26,823,33.02188405797101,Price model (price effect ≤ 0),price term dropped (coefficient was positive)
+South 4,South,4,2023-01-02,823,33.02188405797101,Price model (price effect ≤ 0),price term dropped (coefficient was positive)
+South 4,South,4,2023-01-09,823,33.02188405797101,Price model (price effect ≤ 0),price term dropped (coefficient was positive)
+South 4,South,4,2023-01-16,823,33.02188405797101,Price model (price effect ≤ 0),price term dropped (coefficient was positive)
+South 4,South,4,2023-01-23,823,33.02188405797101,Price model (price effect ≤ 0),price term dropped (coefficient was positive)
+South 4,South,4,2023-01-30,823,33.02188405797101,Price model (price effect ≤ 0),price term dropped (coefficient was positive)
+South 4,South,4,2023-02-06,823,33.02188405797101,Price model (price effect ≤ 0),price term dropped (coefficient was positive)
+South 4,South,4,2023-02-13,823,33.02188405797101,Price model (price effect ≤ 0),price term dropped (coefficient was positive)
+South 4,South,4,2023-02-20,823,33.02188405797101,Price model (price effect ≤ 0),price term dropped (coefficient was positive)
+South 4,South,4,2023-02-27,823,33.02188405797101,Price model (price effect ≤ 0),price term dropped (coefficient was positive)
+South 4,South,4,2023-03-06,823,33.02188405797101,Price model (price effect ≤ 0),price term dropped (coefficient was positive)
+South 4,South,4,2023-03-13,823,33.02188405797101,Price model (price effect ≤ 0),price term dropped (coefficient was positive)
+South 4,South,4,2023-03-20,823,33.02188405797101,Price model (price effect ≤ 0),price term dropped (coefficient was positive)
+South 4,South,4,2023-03-27,823,33.02188405797101,Price model (price effect ≤ 0),price term dropped (coefficient was positive)
+South 4,South,4,2023-04-03,823,33.02188405797101,Price model (price effect ≤ 0),price term dropped (coefficient was positive)
+North 5,North,5,2022-04-11,31,44.41954388978111,"Median of 3 (seasonal clean, price, SES clean)",price term dropped (coefficient was positive)
+North 5,North,5,2022-04-18,31,44.41954388978111,"Median of 3 (seasonal clean, price, SES clean)",price term dropped (coefficient was positive)
+North 5,North,5,2022-04-25,30,44.41954388978111,"Median of 3 (seasonal clean, price, SES clean)",price term dropped (coefficient was positive)
+North 5,North,5,2022-05-02,30,44.41954388978111,"Median of 3 (seasonal clean, price, SES clean)",price term dropped (coefficient was positive)
+North 5,North,5,2022-05-09,30,44.41954388978111,"Median of 3 (seasonal clean, price, SES clean)",price term dropped (coefficient was positive)
+North 5,North,5,2022-05-16,30,44.41954388978111,"Median of 3 (seasonal clean, price, SES clean)",price term dropped (coefficient was positive)
+North 5,North,5,2022-05-23,30,44.41954388978111,"Median of 3 (seasonal clean, price, SES clean)",price term dropped (coefficient was positive)
+North 5,North,5,2022-05-30,30,44.41954388978111,"Median of 3 (seasonal clean, price, SES clean)",price term dropped (coefficient was positive)
+North 5,North,5,2022-06-06,30,44.41954388978111,"Median of 3 (seasonal clean, price, SES clean)",price term dropped (coefficient was positive)
+North 5,North,5,2022-06-13,30,44.41954388978111,"Median of 3 (seasonal clean, price, SES clean)",price term dropped (coefficient was positive)
+North 5,North,5,2022-06-20,30,44.41954388978111,"Median of 3 (seasonal clean, price, SES clean)",price term dropped (coefficient was positive)
+North 5,North,5,2022-06-27,30,44.41954388978111,"Median of 3 (seasonal clean, price, SES clean)",price term dropped (coefficient was positive)
+North 5,North,5,2022-07-04,30,44.41954388978111,"Median of 3 (seasonal clean, price, SES clean)",price term dropped (coefficient was positive)
+North 5,North,5,2022-07-11,30,44.41954388978111,"Median of 3 (seasonal clean, price, SES clean)",price term dropped (coefficient was positive)
+North 5,North,5,2022-07-18,30,44.41954388978111,"Median of 3 (seasonal clean, price, SES clean)",price term dropped (coefficient was positive)
+North 5,North,5,2022-07-25,30,44.41954388978111,"Median of 3 (seasonal clean, price, SES clean)",price term dropped (coefficient was positive)
+North 5,North,5,2022-08-01,30,44.41954388978111,"Median of 3 (seasonal clean, price, SES clean)",price term dropped (coefficient was positive)
+North 5,North,5,2022-08-08,30,44.41954388978111,"Median of 3 (seasonal clean, price, SES clean)",price term dropped (coefficient was positive)
+North 5,North,5,2022-08-15,30,44.41954388978111,"Median of 3 (seasonal clean, price, SES clean)",price term dropped (coefficient was positive)
+North 5,North,5,2022-08-22,30,44.41954388978111,"Median of 3 (seasonal clean, price, SES clean)",price term dropped (coefficient was positive)
+North 5,North,5,2022-08-29,30,44.41954388978111,"Median of 3 (seasonal clean, price, SES clean)",price term dropped (coefficient was positive)
+North 5,North,5,2022-09-05,30,44.41954388978111,"Median of 3 (seasonal clean, price, SES clean)",price term dropped (coefficient was positive)
+North 5,North,5,2022-09-12,30,44.41954388978111,"Median of 3 (seasonal clean, price, SES clean)",price term dropped (coefficient was positive)
+North 5,North,5,2022-09-19,30,44.41954388978111,"Median of 3 (seasonal clean, price, SES clean)",price term dropped (coefficient was positive)
+North 5,North,5,2022-09-26,30,44.41954388978111,"Median of 3 (seasonal clean, price, SES clean)",price term dropped (coefficient was positive)
+North 5,North,5,2022-10-03,30,44.41954388978111,"Median of 3 (seasonal clean, price, SES clean)",price term dropped (coefficient was positive)
+North 5,North,5,2022-10-10,30,44.41954388978111,"Median of 3 (seasonal clean, price, SES clean)",price term dropped (coefficient was positive)
+North 5,North,5,2022-10-17,30,44.41954388978111,"Median of 3 (seasonal clean, price, SES clean)",price term dropped (coefficient was positive)
+North 5,North,5,2022-10-24,30,44.41954388978111,"Median of 3 (seasonal clean, price, SES clean)",price term dropped (coefficient was positive)
+North 5,North,5,2022-10-31,30,44.41954388978111,"Median of 3 (seasonal clean, price, SES clean)",price term dropped (coefficient was positive)
+North 5,North,5,2022-11-07,30,44.41954388978111,"Median of 3 (seasonal clean, price, SES clean)",price term dropped (coefficient was positive)
+North 5,North,5,2022-11-14,30,44.41954388978111,"Median of 3 (seasonal clean, price, SES clean)",price term dropped (coefficient was positive)
+North 5,North,5,2022-11-21,47,44.41954388978111,"Median of 3 (seasonal clean, price, SES clean)",price term dropped (coefficient was positive)
+North 5,North,5,2022-11-28,47,44.41954388978111,"Median of 3 (seasonal clean, price, SES clean)",price term dropped (coefficient was positive)
+North 5,North,5,2022-12-05,449,44.41954388978111,"Median of 3 (seasonal clean, price, SES clean)",price term dropped (coefficient was positive)
+North 5,North,5,2022-12-12,449,44.41954388978111,"Median of 3 (seasonal clean, price, SES clean)",price term dropped (coefficient was positive)
+North 5,North,5,2022-12-19,449,44.41954388978111,"Median of 3 (seasonal clean, price, SES clean)",price term dropped (coefficient was positive)
+North 5,North,5,2022-12-26,449,44.41954388978111,"Median of 3 (seasonal clean, price, SES clean)",price term dropped (coefficient was positive)
+North 5,North,5,2023-01-02,449,44.41954388978111,"Median of 3 (seasonal clean, price, SES clean)",price term dropped (coefficient was positive)
+North 5,North,5,2023-01-09,449,44.41954388978111,"Median of 3 (seasonal clean, price, SES clean)",price term dropped (coefficient was positive)
+North 5,North,5,2023-01-16,449,44.41954388978111,"Median of 3 (seasonal clean, price, SES clean)",price term dropped (coefficient was positive)
+North 5,North,5,2023-01-23,449,44.41954388978111,"Median of 3 (seasonal clean, price, SES clean)",price term dropped (coefficient was positive)
+North 5,North,5,2023-01-30,449,44.41954388978111,"Median of 3 (seasonal clean, price, SES clean)",price term dropped (coefficient was positive)
+North 5,North,5,2023-02-06,449,44.41954388978111,"Median of 3 (seasonal clean, price, SES clean)",price term dropped (coefficient was positive)
+North 5,North,5,2023-02-13,449,44.41954388978111,"Median of 3 (seasonal clean, price, SES clean)",price term dropped (coefficient was positive)
+North 5,North,5,2023-02-20,449,44.41954388978111,"Median of 3 (seasonal clean, price, SES clean)",price term dropped (coefficient was positive)
+North 5,North,5,2023-02-27,449,44.41954388978111,"Median of 3 (seasonal clean, price, SES clean)",price term dropped (coefficient was positive)
+North 5,North,5,2023-03-06,449,44.41954388978111,"Median of 3 (seasonal clean, price, SES clean)",price term dropped (coefficient was positive)
+North 5,North,5,2023-03-13,449,44.41954388978111,"Median of 3 (seasonal clean, price, SES clean)",price term dropped (coefficient was positive)
+North 5,North,5,2023-03-20,449,44.41954388978111,"Median of 3 (seasonal clean, price, SES clean)",price term dropped (coefficient was positive)
+North 5,North,5,2023-03-27,449,44.41954388978111,"Median of 3 (seasonal clean, price, SES clean)",price term dropped (coefficient was positive)
+North 5,North,5,2023-04-03,449,44.41954388978111,"Median of 3 (seasonal clean, price, SES clean)",price term dropped (coefficient was positive)
+South 5,South,5,2022-04-11,50,42.519456023943306,"Median of 3 (seasonal clean, price, SES clean)",price term dropped (coefficient was positive)
+South 5,South,5,2022-04-18,47,42.519456023943306,"Median of 3 (seasonal clean, price, SES clean)",price term dropped (coefficient was positive)
+South 5,South,5,2022-04-25,46,42.519456023943306,"Median of 3 (seasonal clean, price, SES clean)",price term dropped (coefficient was positive)
+South 5,South,5,2022-05-02,45,42.519456023943306,"Median of 3 (seasonal clean, price, SES clean)",price term dropped (coefficient was positive)
+South 5,South,5,2022-05-09,46,42.519456023943306,"Median of 3 (seasonal clean, price, SES clean)",price term dropped (coefficient was positive)
+South 5,South,5,2022-05-16,46,42.519456023943306,"Median of 3 (seasonal clean, price, SES clean)",price term dropped (coefficient was positive)
+South 5,South,5,2022-05-23,46,42.519456023943306,"Median of 3 (seasonal clean, price, SES clean)",price term dropped (coefficient was positive)
+South 5,South,5,2022-05-30,44,42.519456023943306,"Median of 3 (seasonal clean, price, SES clean)",price term dropped (coefficient was positive)
+South 5,South,5,2022-06-06,56,42.519456023943306,"Median of 3 (seasonal clean, price, SES clean)",price term dropped (coefficient was positive)
+South 5,South,5,2022-06-13,44,42.519456023943306,"Median of 3 (seasonal clean, price, SES clean)",price term dropped (coefficient was positive)
+South 5,South,5,2022-06-20,44,42.519456023943306,"Median of 3 (seasonal clean, price, SES clean)",price term dropped (coefficient was positive)
+South 5,South,5,2022-06-27,44,42.519456023943306,"Median of 3 (seasonal clean, price, SES clean)",price term dropped (coefficient was positive)
+South 5,South,5,2022-07-04,44,42.519456023943306,"Median of 3 (seasonal clean, price, SES clean)",price term dropped (coefficient was positive)
+South 5,South,5,2022-07-11,44,42.519456023943306,"Median of 3 (seasonal clean, price, SES clean)",price term dropped (coefficient was positive)
+South 5,South,5,2022-07-18,44,42.519456023943306,"Median of 3 (seasonal clean, price, SES clean)",price term dropped (coefficient was positive)
+South 5,South,5,2022-07-25,44,42.519456023943306,"Median of 3 (seasonal clean, price, SES clean)",price term dropped (coefficient was positive)
+South 5,South,5,2022-08-01,44,42.519456023943306,"Median of 3 (seasonal clean, price, SES clean)",price term dropped (coefficient was positive)
+South 5,South,5,2022-08-08,44,42.519456023943306,"Median of 3 (seasonal clean, price, SES clean)",price term dropped (coefficient was positive)
+South 5,South,5,2022-08-15,44,42.519456023943306,"Median of 3 (seasonal clean, price, SES clean)",price term dropped (coefficient was positive)
+South 5,South,5,2022-08-22,44,42.519456023943306,"Median of 3 (seasonal clean, price, SES clean)",price term dropped (coefficient was positive)
+South 5,South,5,2022-08-29,44,42.519456023943306,"Median of 3 (seasonal clean, price, SES clean)",price term dropped (coefficient was positive)
+South 5,South,5,2022-09-05,44,42.519456023943306,"Median of 3 (seasonal clean, price, SES clean)",price term dropped (coefficient was positive)
+South 5,South,5,2022-09-12,44,42.519456023943306,"Median of 3 (seasonal clean, price, SES clean)",price term dropped (coefficient was positive)
+South 5,South,5,2022-09-19,44,42.519456023943306,"Median of 3 (seasonal clean, price, SES clean)",price term dropped (coefficient was positive)
+South 5,South,5,2022-09-26,48,42.519456023943306,"Median of 3 (seasonal clean, price, SES clean)",price term dropped (coefficient was positive)
+South 5,South,5,2022-10-03,48,42.519456023943306,"Median of 3 (seasonal clean, price, SES clean)",price term dropped (coefficient was positive)
+South 5,South,5,2022-10-10,52,42.519456023943306,"Median of 3 (seasonal clean, price, SES clean)",price term dropped (coefficient was positive)
+South 5,South,5,2022-10-17,48,42.519456023943306,"Median of 3 (seasonal clean, price, SES clean)",price term dropped (coefficient was positive)
+South 5,South,5,2022-10-24,48,42.519456023943306,"Median of 3 (seasonal clean, price, SES clean)",price term dropped (coefficient was positive)
+South 5,South,5,2022-10-31,46,42.519456023943306,"Median of 3 (seasonal clean, price, SES clean)",price term dropped (coefficient was positive)
+South 5,South,5,2022-11-07,44,42.519456023943306,"Median of 3 (seasonal clean, price, SES clean)",price term dropped (coefficient was positive)
+South 5,South,5,2022-11-14,44,42.519456023943306,"Median of 3 (seasonal clean, price, SES clean)",price term dropped (coefficient was positive)
+South 5,South,5,2022-11-21,68,42.519456023943306,"Median of 3 (seasonal clean, price, SES clean)",price term dropped (coefficient was positive)
+South 5,South,5,2022-11-28,68,42.519456023943306,"Median of 3 (seasonal clean, price, SES clean)",price term dropped (coefficient was positive)
+South 5,South,5,2022-12-05,426,42.519456023943306,"Median of 3 (seasonal clean, price, SES clean)",price term dropped (coefficient was positive)
+South 5,South,5,2022-12-12,475,42.519456023943306,"Median of 3 (seasonal clean, price, SES clean)",price term dropped (coefficient was positive)
+South 5,South,5,2022-12-19,475,42.519456023943306,"Median of 3 (seasonal clean, price, SES clean)",price term dropped (coefficient was positive)
+South 5,South,5,2022-12-26,475,42.519456023943306,"Median of 3 (seasonal clean, price, SES clean)",price term dropped (coefficient was positive)
+South 5,South,5,2023-01-02,475,42.519456023943306,"Median of 3 (seasonal clean, price, SES clean)",price term dropped (coefficient was positive)
+South 5,South,5,2023-01-09,475,42.519456023943306,"Median of 3 (seasonal clean, price, SES clean)",price term dropped (coefficient was positive)
+South 5,South,5,2023-01-16,475,42.519456023943306,"Median of 3 (seasonal clean, price, SES clean)",price term dropped (coefficient was positive)
+South 5,South,5,2023-01-23,475,42.519456023943306,"Median of 3 (seasonal clean, price, SES clean)",price term dropped (coefficient was positive)
+South 5,South,5,2023-01-30,475,42.519456023943306,"Median of 3 (seasonal clean, price, SES clean)",price term dropped (coefficient was positive)
+South 5,South,5,2023-02-06,475,42.519456023943306,"Median of 3 (seasonal clean, price, SES clean)",price term dropped (coefficient was positive)
+South 5,South,5,2023-02-13,475,42.519456023943306,"Median of 3 (seasonal clean, price, SES clean)",price term dropped (coefficient was positive)
+South 5,South,5,2023-02-20,475,42.519456023943306,"Median of 3 (seasonal clean, price, SES clean)",price term dropped (coefficient was positive)
+South 5,South,5,2023-02-27,475,42.519456023943306,"Median of 3 (seasonal clean, price, SES clean)",price term dropped (coefficient was positive)
+South 5,South,5,2023-03-06,475,42.519456023943306,"Median of 3 (seasonal clean, price, SES clean)",price term dropped (coefficient was positive)
+South 5,South,5,2023-03-13,475,42.519456023943306,"Median of 3 (seasonal clean, price, SES clean)",price term dropped (coefficient was positive)
+South 5,South,5,2023-03-20,475,42.519456023943306,"Median of 3 (seasonal clean, price, SES clean)",price term dropped (coefficient was positive)
+South 5,South,5,2023-03-27,475,42.519456023943306,"Median of 3 (seasonal clean, price, SES clean)",price term dropped (coefficient was positive)
+South 5,South,5,2023-04-03,475,42.519456023943306,"Median of 3 (seasonal clean, price, SES clean)",price term dropped (coefficient was positive)

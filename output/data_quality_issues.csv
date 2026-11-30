@@ -1,17 +1,17 @@
 series,week,type,detail
 North 5,2020-08-31,launch,no sales in first 8 weeks; series starts 2020-08-31
 South 5,2020-08-31,launch,no sales in first 8 weeks; series starts 2020-08-31
-North 2,2020-08-24,price missing,positive sales but no price; interpolated from neighbours
-North 5,2020-09-21,price missing,positive sales but no price; interpolated from neighbours
-North 5,2020-11-16,price missing,positive sales but no price; interpolated from neighbours
-North 5,2021-05-31,price missing,positive sales but no price; interpolated from neighbours
-North 5,2021-11-01,price missing,positive sales but no price; interpolated from neighbours
-South 2,2020-08-24,price missing,positive sales but no price; interpolated from neighbours
-South 5,2020-09-21,price missing,positive sales but no price; interpolated from neighbours
-South 5,2021-02-22,price missing,positive sales but no price; interpolated from neighbours
-South 5,2021-05-24,price missing,positive sales but no price; interpolated from neighbours
-South 5,2021-05-31,price missing,positive sales but no price; interpolated from neighbours
-South 5,2021-11-01,price missing,positive sales but no price; interpolated from neighbours
+North 2,2020-08-24,price missing,positive sales but no price; last known earlier price used
+North 5,2020-09-21,price missing,positive sales but no price; last known earlier price used
+North 5,2020-11-16,price missing,positive sales but no price; last known earlier price used
+North 5,2021-05-31,price missing,positive sales but no price; last known earlier price used
+North 5,2021-11-01,price missing,positive sales but no price; last known earlier price used
+South 2,2020-08-24,price missing,positive sales but no price; last known earlier price used
+South 5,2020-09-21,price missing,positive sales but no price; last known earlier price used
+South 5,2021-02-22,price missing,positive sales but no price; last known earlier price used
+South 5,2021-05-24,price missing,positive sales but no price; last known earlier price used
+South 5,2021-05-31,price missing,positive sales but no price; last known earlier price used
+South 5,2021-11-01,price missing,positive sales but no price; last known earlier price used
 North/South 1,2021-11-15,regional mismatch,South/North ratio 3.00 vs usual 1.18
 North/South 3,2020-09-28,regional mismatch,South/North ratio 3.13 vs usual 1.26
 North/South 3,2020-10-05,regional mismatch,South/North ratio 0.46 vs usual 1.26
@@ -26,6 +26,7 @@ North 1,2021-02-01,unusual price,price 13.71 vs local median 30.56
 North 1,2021-10-18,unusual price,price 34.82 vs local median 21.76
 North 1,2021-11-01,unusual price,price 9.01 vs local median 21.26
 North 3,2021-04-05,unusual price,price 48.04 vs local median 26.36
+North 5,2020-09-28,unusual price,price 11.66 vs local median 24.94
 North 5,2020-10-12,unusual price,price 24.94 vs local median 11.84
 North 5,2021-03-22,unusual price,price 39.04 vs local median 17.40
 South 1,2021-02-01,unusual price,price 12.25 vs local median 30.82
@@ -33,6 +34,7 @@ South 1,2021-10-18,unusual price,price 32.96 vs local median 21.20
 South 1,2021-11-01,unusual price,price 9.34 vs local median 20.08
 South 3,2021-03-29,unusual price,price 36.44 vs local median 23.17
 South 3,2021-04-05,unusual price,price 43.36 vs local median 22.64
+South 5,2020-09-28,unusual price,price 11.04 vs local median 23.18
 South 5,2020-10-12,unusual price,price 23.18 vs local median 11.22
 South 5,2021-03-22,unusual price,price 35.92 vs local median 16.39
 North 5,2020-09-07,zero sales,zero sales after first sale (gap / stock-out?)
