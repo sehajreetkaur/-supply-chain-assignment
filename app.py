@@ -722,6 +722,14 @@ with tabs[4]:
                    f"low **{num(x['low'].sum())}** ({x['low_basis'].iloc[0]}), central **{num(x['central'].sum())}** "
                    f"(official forecast, {x['central_method'].iloc[0]}), high **{num(x['high'].sum())}** "
                    f"({x['high_basis'].iloc[0]}). Confirm the product's status with the category manager.")
+        # 52-week view: does the seasonal pattern bring back last year's (different) level later on?
+        base13 = float(np.median(f13["forecast"]))
+        later = fc.iloc[HORIZON:]
+        jump = later[later["forecast"] > 3 * max(base13, 1)]
+        if len(jump):
+            st.info(f"**52-week view:** from {jump['Week'].iloc[0]:%B %Y} the forecast repeats last year's "
+                    f"level for those weeks (~{num(jump['forecast'].median())} per week vs ~{num(base13)} now). "
+                    f"That is only valid if last year's product line / level returns.")
     elif any(k in life_s["Status"] for k in ("phase-out", "withdrawal", "relaunch")):
         st.warning(f"**Check before planning:** {life_s['Status']}.")
     m_row = met[(met["Series"] == series) & (met["method"] == method)].iloc[0]

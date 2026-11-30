@@ -357,7 +357,7 @@ def fig_scenarios(ds, sc, out):
         ax.plot(x["Week"], x["high"], color=C_PROMO, lw=1.6, ls="--", label=f"high: {x['high_basis'].iloc[0]}")
         ax.plot(x["Week"], x["low"], color=C_UNITS, lw=1.6, ls="--", label=f"low: {x['low_basis'].iloc[0]}")
         ax.plot(x["Week"], x["central"], color=C_FCST, lw=2.4, label="central = official forecast")
-        ax.set_title(f"{s}: 13 weeks low {x['low'].sum():,.0f} · central {x['central'].sum():,.0f} · "
+        ax.set_title(f"{s}: 13 weeks low {x['low'].sum():,.0f} · central {x['central'].round().sum():,.0f} · "
                      f"high {x['high'].sum():,.0f}", fontsize=11)
         ax.xaxis.set_major_locator(mdates.MonthLocator(bymonth=[1, 4, 7, 10]))
         ax.xaxis.set_major_formatter(mdates.DateFormatter("%b %y"))

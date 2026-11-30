@@ -464,13 +464,15 @@ def build():
         ("Choice", dict(size=13, bold=True, color=NAVY)),
         (f"Lowest MAPE averaged over both regions → one method per group: {choice_txt}. Best per single "
          f"series is shown in the suite for information. Fallbacks are labelled: e.g. seasonal needs 65 weeks and "
-         f"ran as SES in {fb:.0%} of origins.", dict(size=10.5)),
+         f"ran as SES in {fb:.0%} of origins. The simple level methods (recent median / mean, regime median, "
+         f"MAPE-weighted) were tested but **excluded from selection**: they only won the backtest on noise and "
+         f"lost clearly out of sample.", dict(size=10.5)),
         ("Out-of-sample check", dict(size=13, bold=True, color=NAVY)),
-        (f"Choosing with earlier data only and scoring on the **last 13 known weeks**: "
-         f"{vsum.loc['Last 13 known weeks', 'chosen_MAPE']:.0%} (naive {vsum.loc['Last 13 known weeks', 'naive_MAPE']:.0%}); "
-         f"on the **same season last year**: {vsum.loc['Same season last year', 'chosen_MAPE']:.0%} "
-         f"(naive {vsum.loc['Same season last year', 'naive_MAPE']:.0%}). Expect real errors above the "
-         f"backtest's {mape_sel:.0%}.", dict(size=10.5)),
+        (f"Methods chosen with earlier data only, then scored: **last 13 known weeks "
+         f"{vsum.loc['Last 13 known weeks', 'chosen_MAPE']:.1%}**, **Apr–Jul 2021 "
+         f"{vsum.loc['Same season last year', 'chosen_MAPE']:.1%}** – vs naive "
+         f"{vsum.loc['Last 13 known weeks', 'naive_MAPE']:.0%} / {vsum.loc['Same season last year', 'naive_MAPE']:.0%}. "
+         f"Expect real errors around 50%, slightly above the backtest's {mape_sel:.0%}.", dict(size=10.5)),
     ], spacing=3)
     text(s, MARGIN, Inches(5.25), Inches(8.3), Inches(1.75), [
         ("Average MAPE over 10 series: " + " · ".join(f"{SHORT[m]} **{mean[m]:.0%}**" for m in
@@ -513,8 +515,9 @@ def build():
                 run.font.bold = True
     if len(sc):
         picture(s, FIG / "12_scenarios.png", MARGIN, Inches(4.55), Inches(5.3), Inches(1.85))
-        tot = sc.groupby("Series")[["low", "central", "high"]].sum()
-        sc_txt = "; ".join(f"{k}: low {v['low']:,.0f} · central {v['central']:,.0f} · high {v['high']:,.0f}"
+        tot = sc.groupby("Series")[["low", "high"]].sum()
+        tot["central"] = t["fc"].reindex(tot.index)          # = forecast CSV totals
+        sc_txt = "; ".join(f"{k}: low {v['low']:,.0f} · **central {v['central']:,.0f}** · high {v['high']:,.0f}"
                            for k, v in tot.iterrows())
     else:
         sc_txt = "no series with a level shift"
@@ -529,12 +532,13 @@ def build():
     text(s, Inches(9.05), Inches(1.35) + Inches(0.27) * rows + Inches(0.12), Inches(3.8),
          H - Inches(0.55) - (Inches(1.35) + Inches(0.27) * rows + Inches(0.12)), [
         ("⚠ Group 5 scenarios (13 weeks)", dict(size=12, bold=True, color=WHITE)),
-        (sc_txt + ". Low = level before the December shift; high = winter level continues; central = official "
-         "method. The last weeks point to a phase-out – confirm with the category manager.",
-         dict(size=9.5, color=WHITE)),
+        (sc_txt + ". Low = level before the December shift; central = official forecast (~30–46 units/week); "
+         "high = winter level (~450/week) continues. The last weeks point to a phase-out – confirm with the "
+         "category manager. The 52-week view repeats last winter's level from Dec 2022 – only valid if the "
+         "winter product line returns.", dict(size=9, color=WHITE)),
         ("⚠ Group 2", dict(size=12, bold=True, color=WHITE)),
-        ("Forecast is ~45% below last spring × the +72% growth, and well below the last 13 weeks – "
-         "treat as a floor.", dict(size=9.5, color=WHITE)),
+        ("Conservative forecast with upside risk: the group grew +72% year on year and the last 13 weeks "
+         "ran well above the forecast.", dict(size=9, color=WHITE)),
     ], fill=ORANGE, inset=0.1, spacing=3)
 
     REPORT.mkdir(exist_ok=True)

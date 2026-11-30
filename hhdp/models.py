@@ -82,8 +82,10 @@ SHORT = {"naive": "Naive", "ses": "SES", "trend": "Damped trend", "seasonal": "S
          "combo3": "Median of 3", "recent_median": "Recent median", "recent_mean": "Recent mean",
          "regime_median": "Regime median", "mape_weighted": "MAPE-weighted"}
 EXTRA = ("recent_median", "recent_mean", "regime_median", "mape_weighted")
-# methods eligible for the official (pooled) selection; the others are shown for comparison
-CANDIDATES = list(METHODS)
+# methods eligible for the official (pooled) selection. The simple level methods (EXTRA) are
+# backtested and shown for comparison but not selectable: they won the backtest only on noise and
+# lost clearly in the out-of-sample check (last 13 known weeks, same season last year).
+CANDIDATES = [m for m in METHODS if m not in EXTRA]
 # methods whose forecast depends on the assumed future price
 PRICE_METHODS = {"price", "combo", "price_neg", "combo_clean", "combo3", "mape_weighted"}
 
