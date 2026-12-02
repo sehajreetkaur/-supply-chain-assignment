@@ -164,19 +164,21 @@ st.sidebar.caption("Hafen & Home · weekly sales, price cuts and forecasts")
 src = st.sidebar.radio("Data", ["Sample data", "Upload my files"], horizontal=True,
                        help="Upload either one long file (Week, Region, Product, Sales_units, "
                             "Price_eur) or two wide files: sales and prices, one column per "
-                            "series such as 'North 1'. CSV, .xls and .xlsx are accepted.")
+                            "series such as 'North 1', or one Excel workbook with a sales sheet and a price "
+                            "sheet. CSV, .xls and .xlsx are accepted.")
 if src == "Upload my files":
     files = st.sidebar.file_uploader("CSV or Excel files", type=["csv", "xls", "xlsx"],
                                      accept_multiple_files=True)
     if not files:
         st.title("Import your data")
         st.info("Upload **one long file** (Week, Region, Product, Sales_units, Price_eur) or "
-                "**two wide files** (sales and prices, one column per series like *North 1*). "
-                "CSV, .xls and .xlsx work. Empty sales rows at the end of the file are treated as "
+                "**two wide files** (sales and prices, one column per series like *North 1*), or "
+                "**one Excel workbook** with a sales sheet and a price sheet. CSV, .xls and .xlsx work. Empty sales rows at the end of the file are treated as "
                 "the weeks to forecast.")
         st.stop()
     if len(files) > 2:
-        st.error("Please upload one long file or exactly two wide files (sales + prices).")
+        st.error("Please upload one long file, exactly two wide files (sales + prices) or one "
+                 "Excel workbook with both sheets.")
         st.stop()
     blobs = tuple(f.getvalue() for f in files)
     names = tuple(f.name for f in files)
