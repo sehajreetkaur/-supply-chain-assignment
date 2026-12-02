@@ -46,7 +46,7 @@ python3.14 -m venv .venv
 
 ## The suite
 
-Sidebar: data source (sample, one long file or the two wide files; CSV / .xls / .xlsx, validated on import), product group, region, and
+Sidebar: data source (sample, one long file, the two wide files, or one Excel workbook with a sales sheet and a price sheet; CSV / .xls / .xlsx, validated on import), product group, region, and
 assumptions (gross margin for the profit test, discount threshold for a price-cut week).
 
 | Tab | Planner question | What it shows |

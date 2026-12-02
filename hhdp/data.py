@@ -10,6 +10,7 @@ Rows after the last observed sales week are kept as *future* rows (forecast hori
 from __future__ import annotations
 
 import io
+import warnings
 from dataclasses import dataclass, field
 
 import numpy as np
@@ -39,6 +40,29 @@ def _read(src) -> pd.DataFrame:
     return pd.read_csv(src)
 
 
+def _read_tables(src, name: str = "") -> list[tuple[pd.DataFrame, str]]:
+    """Every non-empty table in one source, with a label for telling sales from prices.
+
+    CSV -> one table labelled with the file name. Excel -> one table per non-empty sheet,
+    labelled with the sheet name (e.g. 'Sales in unit', 'Prices in Euro').
+    """
+    head = bytes(src[:4]) if isinstance(src, (bytes, bytearray)) else b""
+    is_path_xl = isinstance(src, str) and src.lower().endswith((".xls", ".xlsx"))
+    if not (head in (XLS_MAGIC, XLSX_MAGIC) or is_path_xl):
+        return [(_read(src), name)]
+    engine = "xlrd" if head == XLS_MAGIC or str(src).lower().endswith(".xls") else "openpyxl"
+    buf = io.BytesIO(src) if head else src
+    with warnings.catch_warnings():        # pandas marks xlrd as deprecated; it is still the
+        warnings.simplefilter("ignore")    # only .xls reader available in the browser build
+        sheets = pd.read_excel(buf, sheet_name=None, engine=engine)
+    out = []
+    for sheet, df in sheets.items():
+        df = df.dropna(axis=1, how="all").dropna(how="all")   # drop blank columns / rows
+        if not df.empty:
+            out.append((df, str(sheet)))
+    return out
+
+
 def _split_series(name: str) -> tuple[str, str]:
     parts = str(name).strip().rsplit(" ", 1)
     return (parts[0], parts[1]) if len(parts) == 2 else (str(name), "")
@@ -65,9 +89,14 @@ def _looks_like_price(df: pd.DataFrame) -> bool:
 
 
 def load(*sources, names: list[str] | None = None) -> pd.DataFrame:
-    """Load one long file or a sales+price pair of wide files into tidy format."""
-    frames = [_read(s) for s in sources]
-    names = names or [""] * len(frames)
+    """Load one long file, a sales + price pair of wide files, or one Excel workbook whose
+    sheets hold the sales and the prices, into tidy format."""
+    names = list(names) if names else [""] * len(sources)
+    frames, labels = [], []
+    for src, n in zip(sources, names):
+        for df, label in _read_tables(src, n):
+            frames.append(df)
+            labels.append(label)
 
     longs = [f for f in frames if _is_long(f)]
     if longs:
@@ -84,11 +113,18 @@ def load(*sources, names: list[str] | None = None) -> pd.DataFrame:
         df["Product"] = df["Product"].astype(str)
         df["Series"] = df["Region"].astype(str) + " " + df["Product"]
     else:
+        if len(frames) > 2:   # e.g. a workbook with extra sheets: pick sales and prices by name
+            s_i = [i for i, l in enumerate(labels) if "sale" in l.lower() or "unit" in l.lower()]
+            p_i = [i for i, l in enumerate(labels) if "price" in l.lower()]
+            if len(s_i) == 1 and len(p_i) == 1 and s_i != p_i:
+                frames = [frames[s_i[0]], frames[p_i[0]]]
+                labels = [labels[s_i[0]], labels[p_i[0]]]
         if len(frames) != 2:
-            raise ValueError("Upload either one long file or two wide files (sales + prices).")
-        # decide which wide file is prices: file name first, then value heuristic
+            raise ValueError("Upload one long file, two wide files (sales + prices), or one Excel "
+                             "workbook with a sales sheet and a price sheet.")
+        # decide which table is prices: sheet / file name first, then value heuristic
         idx_price = None
-        for i, n in enumerate(names):
+        for i, n in enumerate(labels):
             if "price" in n.lower():
                 idx_price = i
         if idx_price is None:
